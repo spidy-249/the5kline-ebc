@@ -1,0 +1,1454 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The 5K Line — Everest Base Camp (5,364 m) &amp; Kala Patthar (5,550 m) Trek | Spring 2027</title>
+  <meta name="description" content="Join The 5K Line for an intimate 14-day Everest Base Camp (5,364 m) & Kala Patthar (5,550 m) Trek starting 27 April 2027. Strictly 6–10 trekkers, certified Indian Trek Leader, licensed Nepali Sherpa Guide, and dedicated professional photographer included." />
+
+  <!-- Google Fonts: Plus Jakarta Sans (Body), Syne (Display), Oswald (Elevation & Stats) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alpine: {
+              bg: '#090D12',
+              surface: '#111822',
+              surfaceLight: '#182230',
+              gold: '#F59E0B',
+              goldHover: '#D97706',
+              snow: '#F8FAFC',
+              muted: '#94A3B8',
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            display: ['"Syne"', 'system-ui', 'sans-serif'],
+            elevation: ['"Oswald"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Base dark alpine styling & subtle topographic contour pattern */
+    body {
+      background-color: #090D12;
+      color: #F8FAFC;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+
+    .topo-bg {
+      background-color: #090D12;
+      background-image:
+        radial-gradient(circle at 18% 12%, rgba(245, 158, 11, 0.06) 0%, transparent 40%),
+        radial-gradient(circle at 82% 28%, rgba(56, 189, 248, 0.05) 0%, transparent 38%),
+        repeating-radial-gradient(
+          ellipse at 50% 0%,
+          transparent 0,
+          transparent 38px,
+          rgba(248, 250, 252, 0.025) 39px,
+          transparent 40px
+        );
+    }
+
+    /* Native details/summary accordion enhancements */
+    details > summary {
+      list-style: none;
+    }
+    details > summary::-webkit-details-marker {
+      display: none;
+    }
+    details[open] .accordion-chevron {
+      transform: rotate(180deg);
+    }
+
+    /* Smooth pulse for floating WhatsApp CTA */
+    @keyframes softPulse {
+      0%, 100% {
+        box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.45);
+      }
+      50% {
+        box-shadow: 0 0 0 12px rgba(34, 197, 94, 0);
+      }
+    }
+    .whatsapp-pulse {
+      animation: softPulse 2.6s infinite;
+    }
+  </style>
+</head>
+
+<body class="topo-bg antialiased selection:bg-amber-500/30 selection:text-amber-200">
+
+  <!-- =========================================================
+       1. STICKY HEADER
+  ========================================================== -->
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-[#090D12]/85 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+      <!-- Brand Logo + Wordmark -->
+      <a href="#top" class="flex items-center gap-3 group">
+        <div class="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-white/15 bg-[#111822]">
+          <img
+            src="./logo.png"
+            alt="The 5K Line Logo"
+            class="h-full w-full object-contain p-1"
+            onerror="this.style.display='none'"
+          />
+        </div>
+        <div class="flex flex-col">
+          <span class="font-display text-lg font-extrabold tracking-wider text-[#F8FAFC] group-hover:text-amber-400 transition-colors">
+            THE 5K LINE
+          </span>
+          <span class="font-elevation text-[10px] uppercase tracking-[0.22em] text-amber-400/90">
+            Above 5,000 Meters
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Primary Navigation" class="hidden items-center gap-7 lg:flex">
+        <a href="#about" class="text-sm font-medium text-slate-300 hover:text-amber-400 transition-colors">About</a>
+        <a href="#itinerary" class="text-sm font-medium text-slate-300 hover:text-amber-400 transition-colors">Itinerary</a>
+        <a href="#gallery" class="text-sm font-medium text-slate-300 hover:text-amber-400 transition-colors">Gallery</a>
+        <a href="#pricing" class="text-sm font-medium text-slate-300 hover:text-amber-400 transition-colors">Pricing</a>
+        <a href="#terms" class="text-sm font-medium text-slate-300 hover:text-amber-400 transition-colors">Terms</a>
+        <a href="#contact" class="text-sm font-medium text-slate-300 hover:text-amber-400 transition-colors">Contact</a>
+      </nav>
+
+      <!-- Desktop Primary CTA + Mobile Menu Button -->
+      <div class="flex items-center gap-3">
+        <a
+          href="#BOOKING_FORM_LINK_HERE"
+          class="inline-flex items-center justify-center rounded-xl bg-amber-500 px-4 py-2.5 text-sm font-bold text-slate-950 shadow-lg shadow-amber-500/20 hover:bg-amber-400 transition-all"
+        >
+          Book Now
+        </a>
+
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          class="inline-flex items-center justify-center rounded-xl border border-white/10 bg-[#111822] p-2.5 text-slate-200 hover:border-amber-500/40 hover:text-amber-400 lg:hidden"
+        >
+          <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path id="menu-icon-open" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            <path id="menu-icon-close" class="hidden" stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden border-t border-white/10 bg-[#0D131C]/95 backdrop-blur-xl lg:hidden">
+      <nav class="mx-auto flex max-w-7xl flex-col space-y-1 px-4 py-4 sm:px-6">
+        <a href="#about" class="mobile-nav-link rounded-xl px-4 py-3 text-base font-medium text-slate-200 hover:bg-white/5 hover:text-amber-400">About</a>
+        <a href="#itinerary" class="mobile-nav-link rounded-xl px-4 py-3 text-base font-medium text-slate-200 hover:bg-white/5 hover:text-amber-400">Itinerary</a>
+        <a href="#gallery" class="mobile-nav-link rounded-xl px-4 py-3 text-base font-medium text-slate-200 hover:bg-white/5 hover:text-amber-400">Gallery</a>
+        <a href="#pricing" class="mobile-nav-link rounded-xl px-4 py-3 text-base font-medium text-slate-200 hover:bg-white/5 hover:text-amber-400">Pricing</a>
+        <a href="#terms" class="mobile-nav-link rounded-xl px-4 py-3 text-base font-medium text-slate-200 hover:bg-white/5 hover:text-amber-400">Terms</a>
+        <a href="#contact" class="mobile-nav-link rounded-xl px-4 py-3 text-base font-medium text-slate-200 hover:bg-white/5 hover:text-amber-400">Contact</a>
+        <div class="pt-3 flex flex-col gap-2.5">
+          <a
+            href="#BOOKING_FORM_LINK_HERE"
+            class="flex items-center justify-center rounded-xl bg-amber-500 px-5 py-3 text-sm font-bold text-slate-950 hover:bg-amber-400"
+          >
+            Book Now — Spring 2027
+          </a>
+          <a
+            href="https://wa.me/9779717012816?text=Hi%20The%205K%20Line!%20I%20am%20interested%20in%20the%20Everest%20Base%20Camp%20Trek%20(27%20April%202027)%20and%20would%20like%20to%20know%20more"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex items-center justify-center gap-2 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-5 py-3 text-sm font-semibold text-emerald-300 hover:bg-emerald-500/20"
+          >
+            Ask on WhatsApp
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- =========================================================
+         2. HERO SECTION
+    ========================================================== -->
+    <section class="relative overflow-hidden border-b border-white/10">
+      <!-- Local Hero Banner Image with Rich Dark Alpine Gradient Overlay -->
+      <div class="absolute inset-0 z-0 bg-[#0B1119]">
+        <img
+          src="./hero.jpg"
+          alt="Himalayan peaks along the Everest Base Camp and Kala Patthar Trek"
+          class="h-full w-full object-cover object-center opacity-50"
+          onerror="this.style.display='none'"
+        />
+        <div class="absolute inset-0 bg-gradient-to-b from-[#090D12]/80 via-[#090D12]/70 to-[#090D12]"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-[#090D12]/90 via-transparent to-[#090D12]/70"></div>
+      </div>
+
+      <div class="relative z-10 mx-auto max-w-7xl px-4 pb-16 pt-14 sm:px-6 sm:pb-24 sm:pt-20 lg:px-8 lg:pt-24">
+        <div class="max-w-4xl">
+          <!-- Top Pill Badge -->
+          <div class="inline-flex flex-wrap items-center gap-2 rounded-full border border-amber-500/35 bg-amber-500/10 px-4 py-1.5 backdrop-blur-md">
+            <span class="h-2 w-2 rounded-full bg-amber-400"></span>
+            <span class="font-elevation text-xs font-medium uppercase tracking-[0.18em] text-amber-300 sm:text-sm">
+              SPRING 2027 &bull; BATCH STARTS 27 APRIL 2027 &bull; STRICTLY 6&ndash;10 TREKKERS
+            </span>
+          </div>
+
+          <!-- Main Headline -->
+          <h1 class="mt-6 font-display text-4xl font-extrabold leading-[1.1] tracking-tight text-[#F8FAFC] sm:text-5xl lg:text-6xl">
+            Everest Base Camp <span class="text-amber-400 font-elevation font-semibold">(5,364 m)</span> &amp; Kala Patthar <span class="text-amber-400 font-elevation font-semibold">(5,550 m)</span> Trek
+          </h1>
+
+          <!-- Subheadline -->
+          <p class="mt-6 max-w-3xl text-base leading-relaxed text-slate-300 sm:text-lg sm:leading-relaxed">
+            <strong class="font-semibold text-white">14 Days / 13 Nights (Kathmandu to Kathmandu)</strong> &mdash; A private, unmerged small-group Himalayan trek led by an experienced certified Indian Trek Leader alongside a licensed, Government-Authorized Nepali Sherpa Guide.
+          </p>
+
+          <!-- Action Buttons -->
+          <div class="mt-8 flex flex-col gap-3.5 sm:flex-row sm:items-center">
+            <a
+              href="#BOOKING_FORM_LINK_HERE"
+              class="inline-flex items-center justify-center gap-2.5 rounded-xl bg-amber-500 px-7 py-4 text-base font-bold text-slate-950 shadow-xl shadow-amber-500/20 hover:bg-amber-400 transition-all"
+            >
+              <span>Book Now</span>
+              <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+              </svg>
+            </a>
+
+            <a
+              href="https://wa.me/9779717012816?text=Hi%20The%205K%20Line!%20I%20am%20interested%20in%20the%20Everest%20Base%20Camp%20Trek%20(27%20April%202027)%20and%20would%20like%20to%20know%20more"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2.5 rounded-xl border border-emerald-400/35 bg-emerald-500/15 px-7 py-4 text-base font-semibold text-emerald-200 backdrop-blur-md hover:bg-emerald-500/25 transition-all"
+            >
+              <svg class="h-5 w-5 fill-current text-emerald-400" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12.031 2C6.502 2 2.004 6.498 2.004 12.027c0 1.766.462 3.49 1.34 5.01L2 22l5.093-1.335a9.98 9.98 0 004.938 1.301h.004c5.527 0 10.025-4.498 10.025-10.027A9.97 9.97 0 0019.124 4.93 9.96 9.96 0 0012.031 2zm5.844 14.234c-.246.693-1.434 1.325-1.988 1.408-.506.076-1.15.108-1.857-.116-.429-.136-.98-.318-1.686-.623-2.968-1.28-4.906-4.267-5.054-4.464-.148-.197-1.206-1.605-1.206-3.062 0-1.457.762-2.173 1.033-2.469.271-.296.591-.37.788-.37.197 0 .394.002.567.01.182.009.426-.069.666.508.246.591.837 2.044.911 2.192.074.148.123.32.025.517-.099.197-.148.32-.296.493-.148.172-.311.385-.444.517-.148.148-.302.309-.13.605.172.296.766 1.263 1.644 2.046 1.13 1.007 2.083 1.32 2.379 1.468.296.148.468.123.64-.074.172-.197.739-.862.936-1.158.197-.296.394-.246.665-.148.271.099 1.724.813 2.02.961.296.148.493.222.567.345.074.123.074.714-.172 1.407z" />
+              </svg>
+              <span>Ask on WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Key Highlight Strip (5 Crisp Stat Tiles) -->
+        <div class="mt-12 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5 lg:gap-4">
+          <div class="rounded-2xl border border-white/10 bg-[#111822]/85 p-4 backdrop-blur-md">
+            <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Departure</p>
+            <p class="mt-1 font-elevation text-xl font-semibold tracking-wide text-white sm:text-2xl">27 April 2027</p>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-[#111822]/85 p-4 backdrop-blur-md">
+            <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Duration</p>
+            <p class="mt-1 font-elevation text-xl font-semibold tracking-wide text-white sm:text-2xl">14D / 13N</p>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-[#111822]/85 p-4 backdrop-blur-md">
+            <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Max Altitude</p>
+            <p class="mt-1 font-elevation text-xl font-semibold tracking-wide text-amber-400 sm:text-2xl">5,550 m</p>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-[#111822]/85 p-4 backdrop-blur-md">
+            <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Group Size</p>
+            <p class="mt-1 font-elevation text-xl font-semibold tracking-wide text-white sm:text-2xl">6&ndash;10 Trekkers</p>
+          </div>
+          <div class="col-span-2 rounded-2xl border border-amber-500/35 bg-amber-500/10 p-4 backdrop-blur-md sm:col-span-1">
+            <p class="text-[11px] font-semibold uppercase tracking-wider text-amber-300">Tariff (KTM&ndash;KTM)</p>
+            <p class="mt-1 font-elevation text-xl font-semibold tracking-wide text-amber-400 sm:text-2xl">INR 1,03,000</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. ABOUT US & WHY CHOOSE THE 5K LINE
+    ========================================================== -->
+    <section id="about" class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
+      <div class="grid gap-10 lg:grid-cols-12 lg:items-end">
+        <div class="lg:col-span-7">
+          <span class="font-elevation text-xs font-semibold uppercase tracking-[0.22em] text-amber-400">
+            About The 5K Line
+          </span>
+          <h2 class="mt-3 font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+            Unhurried High-Altitude Treks Built Above 5,000 Meters
+          </h2>
+          <p class="mt-5 text-base leading-relaxed text-slate-300 sm:text-lg">
+            <strong class="text-white">The 5K Line</strong> is an independent boutique Himalayan trekking brand created for trekkers who want authentic, unhurried high-altitude journeys above 5,000 meters. We replace noisy commercial crowds with genuine mountain camaraderie, clinical altitude safety, and personal mentorship from Kathmandu to the foot of Everest and back.
+          </p>
+        </div>
+        <div class="lg:col-span-5 lg:flex lg:justify-end">
+          <div class="inline-flex items-center gap-4 rounded-2xl border border-white/10 bg-[#111822] px-5 py-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-amber-500/15 text-amber-400">
+              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 20l6-12 4 8 3-6 5 10H3z" />
+              </svg>
+            </div>
+            <div>
+              <p class="font-elevation text-sm uppercase tracking-wider text-amber-400">Dual Leadership Model</p>
+              <p class="text-sm text-slate-300">Certified Indian Trek Leader + Licensed Nepali Sherpa Guide</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Highlight Cards -->
+      <div class="mt-12 grid gap-6 md:grid-cols-3">
+        <!-- Card 1 -->
+        <article class="group rounded-2xl border border-white/10 bg-[#111822]/90 p-7 transition-all hover:border-amber-500/40">
+          <div class="flex items-center justify-between">
+            <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-amber-500/15 text-amber-400">
+              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </div>
+            <span class="font-elevation text-xs uppercase tracking-widest text-amber-400/90">01 &bull; Private Batch</span>
+          </div>
+          <h3 class="mt-6 font-display text-xl font-bold text-white">
+            Strictly Small Batch (6&ndash;10 Trekkers)
+          </h3>
+          <p class="mt-3 text-sm leading-relaxed text-slate-300">
+            An unmerged private group&mdash;no herding with random commercial batches, better teahouse rooms at high camps, cohesive trail pacing, and personal attention every single day.
+          </p>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="group rounded-2xl border border-white/10 bg-[#111822]/90 p-7 transition-all hover:border-amber-500/40">
+          <div class="flex items-center justify-between">
+            <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-amber-500/15 text-amber-400">
+              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+              </svg>
+            </div>
+            <span class="font-elevation text-xs uppercase tracking-widest text-amber-400/90">02 &bull; Altitude Safety</span>
+          </div>
+          <h3 class="mt-6 font-display text-xl font-bold text-white">
+            Less Crowd, Deeper Experience
+          </h3>
+          <p class="mt-3 text-sm leading-relaxed text-slate-300">
+            Thoughtful acclimatization rotations (&ldquo;climb high, sleep low&rdquo; at Namche &amp; Dingboche), daily SpO2 pulse oximeter monitoring, and unhurried time to soak in the Khumbu valleys.
+          </p>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="group rounded-2xl border border-amber-500/30 bg-gradient-to-b from-[#161F2C] to-[#111822] p-7 transition-all hover:border-amber-400/60">
+          <div class="flex items-center justify-between">
+            <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-amber-500/20 text-amber-400">
+              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6.827 6.175A2.31 2.31 0 015.186 7.23c-.38.054-.757.112-1.134.175C2.999 7.58 2.25 8.507 2.25 9.574V18a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9.574c0-1.067-.75-1.994-1.802-2.169a47.865 47.865 0 00-1.134-.175 2.31 2.31 0 01-1.64-1.055l-.822-1.316a2.192 2.192 0 00-1.736-1.039 48.774 48.774 0 00-5.232 0 2.192 2.192 0 00-1.736 1.039l-.821 1.316z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 12.75a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0z" />
+              </svg>
+            </div>
+            <span class="rounded-full bg-amber-500/15 px-3 py-1 font-elevation text-[11px] uppercase tracking-widest text-amber-300">Included Free</span>
+          </div>
+          <h3 class="mt-6 font-display text-xl font-bold text-white">
+            Dedicated Professional Photographer Included
+          </h3>
+          <p class="mt-3 text-sm leading-relaxed text-slate-300">
+            A separate full-time Outdoor Professional Photographer accompanies the batch from Day 01 to Day 14&mdash;every trekker receives 100% complimentary Google Drive access to all high-resolution raw trail photos and uncompressed 4K video clips.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. PHOTO GALLERY ("Frames From the Trail")
+    ========================================================== -->
+    <section id="gallery" class="border-y border-white/10 bg-[#0C121A]/80 py-16 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <span class="font-elevation text-xs font-semibold uppercase tracking-[0.22em] text-amber-400">
+              Visual Journey
+            </span>
+            <h2 class="mt-2 font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+              Frames From the Trail
+            </h2>
+          </div>
+          <p class="max-w-md text-sm text-slate-400">
+            Every moment along the Khumbu valley captured in high-resolution raw photography and 4K video by our dedicated trail photographer.
+          </p>
+        </div>
+
+        <!-- 6-Photo Responsive Grid using local ./photo1.jpg - ./photo6.jpg -->
+        <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <!-- Photo 1 -->
+          <figure class="group relative overflow-hidden rounded-2xl border border-white/15 bg-[#111822]">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-gradient-to-br from-[#16202E] to-[#0B1017]">
+              <img
+                src="./photo1.jpg"
+                alt="Suspension Bridges of Dudh Koshi"
+                class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                onerror="this.style.display='none'"
+              />
+            </div>
+            <div class="absolute right-3 top-3 rounded-full border border-white/15 bg-[#090D12]/80 px-3 py-1 font-elevation text-xs tracking-wider text-amber-400 backdrop-blur-md">
+              2,800 m
+            </div>
+            <figcaption class="border-t border-white/10 bg-[#111822] px-4 py-3.5">
+              <p class="text-sm font-semibold text-white">Suspension Bridges of Dudh Koshi</p>
+              <p class="text-xs text-slate-400">Iconic prayer-flag crossings on the climb to Namche</p>
+            </figcaption>
+          </figure>
+
+          <!-- Photo 2 -->
+          <figure class="group relative overflow-hidden rounded-2xl border border-white/15 bg-[#111822]">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-gradient-to-br from-[#16202E] to-[#0B1017]">
+              <img
+                src="./photo2.jpg"
+                alt="Namche Bazaar Amphitheater"
+                class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                onerror="this.style.display='none'"
+              />
+            </div>
+            <div class="absolute right-3 top-3 rounded-full border border-white/15 bg-[#090D12]/80 px-3 py-1 font-elevation text-xs tracking-wider text-amber-400 backdrop-blur-md">
+              3,440 m
+            </div>
+            <figcaption class="border-t border-white/10 bg-[#111822] px-4 py-3.5">
+              <p class="text-sm font-semibold text-white">Namche Bazaar Amphitheater</p>
+              <p class="text-xs text-slate-400">The historic Sherpa capital carved into the mountainside</p>
+            </figcaption>
+          </figure>
+
+          <!-- Photo 3 -->
+          <figure class="group relative overflow-hidden rounded-2xl border border-white/15 bg-[#111822]">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-gradient-to-br from-[#16202E] to-[#0B1017]">
+              <img
+                src="./photo3.jpg"
+                alt="Tengboche and Ama Dablam"
+                class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                onerror="this.style.display='none'"
+              />
+            </div>
+            <div class="absolute right-3 top-3 rounded-full border border-white/15 bg-[#090D12]/80 px-3 py-1 font-elevation text-xs tracking-wider text-amber-400 backdrop-blur-md">
+              3,860 m
+            </div>
+            <figcaption class="border-t border-white/10 bg-[#111822] px-4 py-3.5">
+              <p class="text-sm font-semibold text-white">Tengboche &amp; Ama Dablam</p>
+              <p class="text-xs text-slate-400">Spiritual monastery ridge framed by the Himalayan jewel</p>
+            </figcaption>
+          </figure>
+
+          <!-- Photo 4 -->
+          <figure class="group relative overflow-hidden rounded-2xl border border-white/15 bg-[#111822]">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-gradient-to-br from-[#16202E] to-[#0B1017]">
+              <img
+                src="./photo4.jpg"
+                alt="Khumbu Glacier Moraine"
+                class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                onerror="this.style.display='none'"
+              />
+            </div>
+            <div class="absolute right-3 top-3 rounded-full border border-white/15 bg-[#090D12]/80 px-3 py-1 font-elevation text-xs tracking-wider text-amber-400 backdrop-blur-md">
+              4,910 m
+            </div>
+            <figcaption class="border-t border-white/10 bg-[#111822] px-4 py-3.5">
+              <p class="text-sm font-semibold text-white">Khumbu Glacier Moraine</p>
+              <p class="text-xs text-slate-400">High-altitude glacial terrain between Lobuche and Gorakshep</p>
+            </figcaption>
+          </figure>
+
+          <!-- Photo 5 -->
+          <figure class="group relative overflow-hidden rounded-2xl border border-amber-500/35 bg-[#111822]">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-gradient-to-br from-[#16202E] to-[#0B1017]">
+              <img
+                src="./photo5.jpg"
+                alt="Everest Base Camp 5,364 m"
+                class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                onerror="this.style.display='none'"
+              />
+            </div>
+            <div class="absolute right-3 top-3 rounded-full border border-amber-500/40 bg-[#090D12]/85 px-3 py-1 font-elevation text-xs tracking-wider text-amber-400 backdrop-blur-md">
+              5,364 m
+            </div>
+            <figcaption class="border-t border-white/10 bg-[#111822] px-4 py-3.5">
+              <p class="text-sm font-semibold text-white">Everest Base Camp 5,364 m</p>
+              <p class="text-xs text-slate-400">Standing beneath the towering Khumbu Icefall</p>
+            </figcaption>
+          </figure>
+
+          <!-- Photo 6 -->
+          <figure class="group relative overflow-hidden rounded-2xl border border-amber-500/35 bg-[#111822]">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-gradient-to-br from-[#16202E] to-[#0B1017]">
+              <img
+                src="./photo6.jpg"
+                alt="Kala Patthar Sunrise 5,550 m"
+                class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                onerror="this.style.display='none'"
+              />
+            </div>
+            <div class="absolute right-3 top-3 rounded-full border border-amber-500/40 bg-[#090D12]/85 px-3 py-1 font-elevation text-xs tracking-wider text-amber-400 backdrop-blur-md">
+              5,550 m
+            </div>
+            <figcaption class="border-t border-white/10 bg-[#111822] px-4 py-3.5">
+              <p class="text-sm font-semibold text-white">Kala Patthar Sunrise 5,550 m</p>
+              <p class="text-xs text-slate-400">First golden rays hitting the summit pyramid of Mt. Everest</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. DUAL-VIEW 14-DAY ITINERARY
+    ========================================================== -->
+    <section id="itinerary" class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
+      <div class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+        <div>
+          <span class="font-elevation text-xs font-semibold uppercase tracking-[0.22em] text-amber-400">
+            14 Days / 13 Nights &bull; Kathmandu to Kathmandu
+          </span>
+          <h2 class="mt-2 font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+            Complete 14-Day Trek Itinerary
+          </h2>
+          <p class="mt-2 max-w-2xl text-sm text-slate-400 sm:text-base">
+            Designed with two dedicated acclimatization days at Namche Bazaar and Dingboche for safe, confident progression above 5,000 meters.
+          </p>
+        </div>
+
+        <!-- Lightweight View Filter Buttons -->
+        <div class="inline-flex rounded-xl border border-white/10 bg-[#111822] p-1 self-start" role="tablist" aria-label="Itinerary View Filter">
+          <button
+            type="button"
+            data-view="all"
+            class="itinerary-tab rounded-lg bg-amber-500 px-4 py-2 text-xs font-bold text-slate-950 transition-all sm:text-sm"
+          >
+            View Both
+          </button>
+          <button
+            type="button"
+            data-view="quick"
+            class="itinerary-tab rounded-lg px-4 py-2 text-xs font-semibold text-slate-300 hover:text-white transition-all sm:text-sm"
+          >
+            Quick-Glance
+          </button>
+          <button
+            type="button"
+            data-view="detailed"
+            class="itinerary-tab rounded-lg px-4 py-2 text-xs font-semibold text-slate-300 hover:text-white transition-all sm:text-sm"
+          >
+            Detailed Briefings
+          </button>
+        </div>
+      </div>
+
+      <!-- PART A: Quick-Glance Overview Table -->
+      <div id="itinerary-quick" class="mt-10">
+        <div class="mb-4 flex items-center justify-between">
+          <h3 class="font-display text-xl font-bold text-white">
+            Part A &mdash; Quick-Glance Itinerary (Days 01&ndash;14)
+          </h3>
+          <span class="font-elevation text-xs uppercase tracking-widest text-slate-400">Scrollable Overview</span>
+        </div>
+
+        <div class="overflow-hidden rounded-2xl border border-white/10 bg-[#111822]/90">
+          <div class="overflow-x-auto">
+            <table class="w-full min-w-[700px] border-collapse text-left text-sm">
+              <thead>
+                <tr class="border-b border-white/10 bg-[#16202E]/80 text-xs font-semibold uppercase tracking-wider text-amber-400">
+                  <th class="px-5 py-4">Day</th>
+                  <th class="px-5 py-4">Route</th>
+                  <th class="px-5 py-4">Distance</th>
+                  <th class="px-5 py-4">Elevation (Start &rarr; End)</th>
+                  <th class="px-5 py-4">Duration</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-white/5 text-slate-300">
+                <tr class="hover:bg-white/[0.02]">
+                  <td class="px-5 py-3.5 font-elevation font-semibold text-white">Day 01</td>
+                  <td class="px-5 py-3.5 font-medium text-white">Arrival in Kathmandu</td>
+                  <td class="px-5 py-3.5 text-slate-400">&mdash;</td>
+                  <td class="px-5 py-3.5 font-elevation text-amber-300">1,345 m</td>
+                  <td class="px-5 py-3.5">Arrival &amp; Briefing</td>
+                </tr>
+                <tr class="hover:bg-white/[0.02]">
+                  <td class="px-5 py-3.5 font-elevation font-semibold text-white">Day 02</td>
+                  <td class="px-5 py-3.5 font-medium text-white">Fly Kathmandu / Ramechhap to Lukla, Trek to Phakding</td>
+                  <td class="px-5 py-3.5">~8 km</td>
+                  <td class="px-5 py-3.5 font-elevation text-amber-300">2,860 m &rarr; 2,610 m</td>
+                  <td class="px-5 py-3.5">3&ndash;4 hrs</td>
+                </tr>
+                <tr class="hover:bg-white/[0.02]">
+                  <td class="px-5 py-3.5 font-elevation font-semibold text-white">Day 03</td>
+                  <td class="px-5 py-3.5 font-medium text-white">Phakding to Namche Bazaar</td>
+                  <td class="px-5 py-3.5">~11 km</td>
+                  <td class="px-5 py-3.5 font-elevation text-amber-300">2,610 m &rarr; 3,440 m</td>
+                  <td class="px-5 py-3.5">6&ndash;7 hrs</td>
+                </tr>
+                <tr class="bg-amber-500/[0.04] hover:bg-amber-500/[0.07]">
+                  <td class="px-5 py-3.5 font-elevation font-semibold text-amber-400">Day 04</td>
+                  <td class="px-5 py-3.5 font-medium text-white">Acclimatization Day at Namche (Everest View Hotel &amp; Khumjung)</td>
+                  <td class="px-5 py-3.5">~6 km</td>
+                  <td class="px-5 py-3.5 font-elevation text-amber-300">3,440 m &rarr; 3,880 m &rarr; 3,440 m</td>
+                  <td class="px-5 py-3.5">4&ndash;5 hrs</td>
+                </tr>
+                <tr class="hover:bg-white/[0.02]">
+                  <td class="px-5 py-3.5 font-elevation font-semibold text-white">Day 05</td>
+                  <td class="px-5 py-3.5 font-medium text-white">Namche Bazaar to Tengboche</td>
+                  <td class="px-5 py-3.5">~10 km</td>
+                  <td class="px-5 py-3.5 font-elevation text-amber-300">3,440 m &rarr; 3,860 m</td>
+                  <td class="px-5 py-3.5">5&ndash;6 hrs</td>
+                </tr>
+                <tr class="hover:bg-white/[0.02]">
+                  <td class="px-5 py-3.5 font-elevation font-semibold text-white">Day 06</td>
+                  <td class="px-5 py-3.5 font-medium text-white">Tengboche to Dingboche</td>
+                  <td class="px-5 py-3.5">~11 km</td>
+                  <td class="px-5 py-3.5 font-elevation text-amber-300">3,860 m &rarr; 4,410 m</td>
+                  <td class="px-5 py-3.5">5&ndash;6 hrs</td>
+                </tr>
+                <tr class="bg-amber-500/[0.04] hover:bg-amber-500/[0.07]">
+                  <td class="px-5 py-3.5 font-elevation font-semibold text-amber-400">Day 07</td>
+                  <td class="px-5 py-3.5 font-medium text-white">Acclimatization Day at Dingboche (Nangkartshang Hill / Chhukung)</td>
+                  <td class="px-5 py-3.5">~5&ndash;6 km</td>
+                  <td class="px-5 py-3.5 font-elevation text-amber-300">4,410 m &rarr; ~5,050 m &rarr; 4,410 m</td>
+                  <td class="px-5 py-3.5">4&ndash;5 hrs</td>
+                </tr>
+                <tr class="hover:bg-white/[0.02]">
+                  <td class="px-5 py-3.5 font-elevation font-semibold text-white">Day 08</td>
+                  <td class="px-5 py-3.5 font-medium text-white">Dingboche to Lobuche (via Thukla Pass)</td>
+                  <td class="px-5 py-3.5">~8.5 km</td>
+                  <td class="px-5 py-3.5 font-elevation text-amber-300">4,410 m &rarr; 4,910 m</td>
+                  <td class="px-5 py-3.5">5&ndash;6 hrs</td>
+                </tr>
+                <tr class="bg-amber-500/[0.08] hover:bg-amber-500/[0.11]">
+                  <td class="px-5 py-3.5 font-elevation font-semibold text-amber-400">Day 09</td>
+                  <td class="px-5 py-3.5 font-semibold text-white">Lobuche to Gorakshep &amp; Everest Base Camp, return to Gorakshep</td>
+                  <td class="px-5 py-3.5">~12 km</td>
+                  <td class="px-5 py-3.5 font-elevation text-amber-400">4,910 m &rarr; 5,140 m &rarr; 5,364 m &rarr; 5,140 m</td>
+                  <td class="px-5 py-3.5">7&ndash;8 hrs</td>
+                </tr>
+                <tr class="bg-amber-500/[0.08] hover:bg-amber-500/[0.11]">
+                  <td class="px-5 py-3.5 font-elevation font-semibold text-amber-400">Day 10</td>
+                  <td class="px-5 py-3.5 font-semibold text-white">Pre-Dawn Kala Patthar Sunrise Summit &amp; Descent to Pheriche</td>
+                  <td class="px-5 py-3.5">~14 km</td>
+                  <td class="px-5 py-3.5 font-elevation text-amber-400">5,140 m &rarr; 5,550 m &rarr; 4,370 m</td>
+                  <td class="px-5 py-3.5">7&ndash;8 hrs</td>
+                </tr>
+                <tr class="hover:bg-white/[0.02]">
+                  <td class="px-5 py-3.5 font-elevation font-semibold text-white">Day 11</td>
+                  <td class="px-5 py-3.5 font-medium text-white">Pheriche to Namche Bazaar</td>
+                  <td class="px-5 py-3.5">~19 km</td>
+                  <td class="px-5 py-3.5 font-elevation text-amber-300">4,370 m &rarr; 3,440 m</td>
+                  <td class="px-5 py-3.5">6&ndash;7 hrs</td>
+                </tr>
+                <tr class="hover:bg-white/[0.02]">
+                  <td class="px-5 py-3.5 font-elevation font-semibold text-white">Day 12</td>
+                  <td class="px-5 py-3.5 font-medium text-white">Namche Bazaar to Lukla</td>
+                  <td class="px-5 py-3.5">~19 km</td>
+                  <td class="px-5 py-3.5 font-elevation text-amber-300">3,440 m &rarr; 2,860 m</td>
+                  <td class="px-5 py-3.5">6&ndash;7 hrs</td>
+                </tr>
+                <tr class="hover:bg-white/[0.02]">
+                  <td class="px-5 py-3.5 font-elevation font-semibold text-white">Day 13</td>
+                  <td class="px-5 py-3.5 font-medium text-white">Fly Lukla to Kathmandu / Ramechhap &amp; Transfer to Hotel</td>
+                  <td class="px-5 py-3.5 text-slate-400">&mdash;</td>
+                  <td class="px-5 py-3.5 font-elevation text-amber-300">2,860 m &rarr; 1,345 m</td>
+                  <td class="px-5 py-3.5">Flight + Transfer</td>
+                </tr>
+                <tr class="hover:bg-white/[0.02]">
+                  <td class="px-5 py-3.5 font-elevation font-semibold text-white">Day 14</td>
+                  <td class="px-5 py-3.5 font-medium text-white">Departure from Kathmandu</td>
+                  <td class="px-5 py-3.5 text-slate-400">&mdash;</td>
+                  <td class="px-5 py-3.5 font-elevation text-amber-300">1,345 m</td>
+                  <td class="px-5 py-3.5">Airport Drop</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- PART B: Detailed Day-by-Day Trail Briefings (Native <details> Accordions) -->
+      <div id="itinerary-detailed" class="mt-14">
+        <div class="mb-5 flex items-center justify-between">
+          <h3 class="font-display text-xl font-bold text-white">
+            Part B &mdash; Detailed Day-by-Day Trail Briefings (Days 01&ndash;14)
+          </h3>
+          <span class="text-xs text-slate-400">Tap any day to expand</span>
+        </div>
+
+        <div class="space-y-3">
+          <!-- Day 01 -->
+          <details open class="group rounded-2xl border border-white/10 bg-[#111822]/90 transition-colors open:border-amber-500/35">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 sm:px-6">
+              <div class="flex flex-wrap items-center gap-3">
+                <span class="rounded-lg bg-amber-500/15 px-2.5 py-1 font-elevation text-xs font-semibold uppercase tracking-wider text-amber-400">Day 01</span>
+                <span class="font-semibold text-white">Arrival in Kathmandu &amp; Pre-Trek Briefing</span>
+              </div>
+              <div class="flex items-center gap-3 shrink-0">
+                <span class="hidden rounded-full border border-white/10 bg-[#090D12] px-3 py-1 font-elevation text-xs text-slate-300 sm:inline-block">1,345 m</span>
+                <svg class="accordion-chevron h-5 w-5 text-slate-400 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+              </div>
+            </summary>
+            <div class="border-t border-white/5 px-5 pb-5 pt-4 text-sm leading-relaxed text-slate-300 sm:px-6">
+              Arrive at Tribhuvan International Airport (Kathmandu, 1,345 m) for your scheduled pickup and transfer to our 3-star hotel in Thamel. In the late afternoon, meet your certified Indian Trek Leader, licensed Nepali Sherpa Guide, and dedicated trail photographer for a thorough gear check, duffel weight verification, and complete trek briefing.
+            </div>
+          </details>
+
+          <!-- Day 02 -->
+          <details class="group rounded-2xl border border-white/10 bg-[#111822]/90 transition-colors open:border-amber-500/35">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 sm:px-6">
+              <div class="flex flex-wrap items-center gap-3">
+                <span class="rounded-lg bg-amber-500/15 px-2.5 py-1 font-elevation text-xs font-semibold uppercase tracking-wider text-amber-400">Day 02</span>
+                <span class="font-semibold text-white">Fly to Lukla (2,860 m) &amp; Trek to Phakding (2,610 m)</span>
+              </div>
+              <div class="flex items-center gap-3 shrink-0">
+                <span class="hidden rounded-full border border-white/10 bg-[#090D12] px-3 py-1 font-elevation text-xs text-slate-300 sm:inline-block">2,860 m &rarr; 2,610 m</span>
+                <svg class="accordion-chevron h-5 w-5 text-slate-400 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+              </div>
+            </summary>
+            <div class="border-t border-white/5 px-5 pb-5 pt-4 text-sm leading-relaxed text-slate-300 sm:px-6">
+              Take an exhilarating early-morning mountain flight into Tenzing-Hillary Airport, Lukla (2,860 m). <strong class="text-amber-300">Peak Spring Note:</strong> During peak spring season, Civil Aviation authorities routinely reroute Lukla flights via Ramechhap (Manthali Airport), involving a ~4&ndash;5 hour private road transfer from Kathmandu (included in your package). From Lukla, begin a gentle ~8 km (3&ndash;4 hr) descent along the Dudh Koshi River past mani walls, chortens, and spinning prayer wheels to Phakding (2,610 m).
+            </div>
+          </details>
+
+          <!-- Day 03 -->
+          <details class="group rounded-2xl border border-white/10 bg-[#111822]/90 transition-colors open:border-amber-500/35">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 sm:px-6">
+              <div class="flex flex-wrap items-center gap-3">
+                <span class="rounded-lg bg-amber-500/15 px-2.5 py-1 font-elevation text-xs font-semibold uppercase tracking-wider text-amber-400">Day 03</span>
+                <span class="font-semibold text-white">Phakding to Namche Bazaar (3,440 m)</span>
+              </div>
+              <div class="flex items-center gap-3 shrink-0">
+                <span class="hidden rounded-full border border-white/10 bg-[#090D12] px-3 py-1 font-elevation text-xs text-slate-300 sm:inline-block">2,610 m &rarr; 3,440 m</span>
+                <svg class="accordion-chevron h-5 w-5 text-slate-400 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+              </div>
+            </summary>
+            <div class="border-t border-white/5 px-5 pb-5 pt-4 text-sm leading-relaxed text-slate-300 sm:px-6">
+              Follow the glacial Dudh Koshi valley across iconic high suspension bridges, including the legendary Hillary Suspension Bridge draped in prayer flags. Complete Sagarmatha National Park permit checks at Monjo before tackling the steady uphill climb through fragrant pine forests. Catch your very first glimpse of Mt. Everest at Top Danda before arriving in the bustling Sherpa amphitheater of Namche Bazaar (3,440 m). (~11 km | 6&ndash;7 hrs).
+            </div>
+          </details>
+
+          <!-- Day 04 -->
+          <details class="group rounded-2xl border border-white/10 bg-[#111822]/90 transition-colors open:border-amber-500/35">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 sm:px-6">
+              <div class="flex flex-wrap items-center gap-3">
+                <span class="rounded-lg bg-amber-500/15 px-2.5 py-1 font-elevation text-xs font-semibold uppercase tracking-wider text-amber-400">Day 04</span>
+                <span class="font-semibold text-white">Acclimatization at Namche: Everest View Hotel (3,880 m) &amp; Khumjung</span>
+              </div>
+              <div class="flex items-center gap-3 shrink-0">
+                <span class="hidden rounded-full border border-white/10 bg-[#090D12] px-3 py-1 font-elevation text-xs text-slate-300 sm:inline-block">3,440 m &rarr; 3,880 m</span>
+                <svg class="accordion-chevron h-5 w-5 text-slate-400 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+              </div>
+            </summary>
+            <div class="border-t border-white/5 px-5 pb-5 pt-4 text-sm leading-relaxed text-slate-300 sm:px-6">
+              Execute our first active &ldquo;climb high, sleep low&rdquo; acclimatization rotation. Hike up to the panoramic terrace of Everest View Hotel (3,880 m) for sweeping vistas of Mt. Everest, Lhotse, Nuptse, and Ama Dablam. Continue to the traditional green-roofed Sherpa village of Khumjung and its historic monastery before descending back to Namche Bazaar (3,440 m) for an evening SpO2 pulse oximeter &amp; heart-rate check.
+            </div>
+          </details>
+
+          <!-- Day 05 -->
+          <details class="group rounded-2xl border border-white/10 bg-[#111822]/90 transition-colors open:border-amber-500/35">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 sm:px-6">
+              <div class="flex flex-wrap items-center gap-3">
+                <span class="rounded-lg bg-amber-500/15 px-2.5 py-1 font-elevation text-xs font-semibold uppercase tracking-wider text-amber-400">Day 05</span>
+                <span class="font-semibold text-white">Namche Bazaar to Tengboche Monastery (3,860 m)</span>
+              </div>
+              <div class="flex items-center gap-3 shrink-0">
+                <span class="hidden rounded-full border border-white/10 bg-[#090D12] px-3 py-1 font-elevation text-xs text-slate-300 sm:inline-block">3,440 m &rarr; 3,860 m</span>
+                <svg class="accordion-chevron h-5 w-5 text-slate-400 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+              </div>
+            </summary>
+            <div class="border-t border-white/5 px-5 pb-5 pt-4 text-sm leading-relaxed text-slate-300 sm:px-6">
+              Walk one of the most scenic contour trails in the Himalayas high above the Dudh Koshi gorge with Ama Dablam dominating the skyline. Descend to Phunki Tenga for a hot trail lunch, then make a steady 2-hour ascent through blooming spring rhododendron and birch forests to the spiritual ridge of Tengboche Monastery (3,860 m). (~10 km | 5&ndash;6 hrs).
+            </div>
+          </details>
+
+          <!-- Day 06 -->
+          <details class="group rounded-2xl border border-white/10 bg-[#111822]/90 transition-colors open:border-amber-500/35">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 sm:px-6">
+              <div class="flex flex-wrap items-center gap-3">
+                <span class="rounded-lg bg-amber-500/15 px-2.5 py-1 font-elevation text-xs font-semibold uppercase tracking-wider text-amber-400">Day 06</span>
+                <span class="font-semibold text-white">Tengboche to Dingboche (4,410 m)</span>
+              </div>
+              <div class="flex items-center gap-3 shrink-0">
+                <span class="hidden rounded-full border border-white/10 bg-[#090D12] px-3 py-1 font-elevation text-xs text-slate-300 sm:inline-block">3,860 m &rarr; 4,410 m</span>
+                <svg class="accordion-chevron h-5 w-5 text-slate-400 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+              </div>
+            </summary>
+            <div class="border-t border-white/5 px-5 pb-5 pt-4 text-sm leading-relaxed text-slate-300 sm:px-6">
+              Descend gently through Debuche's mossy forest, cross the steel bridge over the Imja Khola, and climb through Pangboche&mdash;the oldest permanent Sherpa settlement in the Khumbu. Pass above the tree line into crisp alpine scrubland and stone-walled barley fields to reach the sunlit valley of Dingboche (4,410 m). (~11 km | 5&ndash;6 hrs).
+            </div>
+          </details>
+
+          <!-- Day 07 -->
+          <details class="group rounded-2xl border border-white/10 bg-[#111822]/90 transition-colors open:border-amber-500/35">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 sm:px-6">
+              <div class="flex flex-wrap items-center gap-3">
+                <span class="rounded-lg bg-amber-500/15 px-2.5 py-1 font-elevation text-xs font-semibold uppercase tracking-wider text-amber-400">Day 07</span>
+                <span class="font-semibold text-white">Acclimatization at Dingboche: Nangkartshang Hill (~5,050 m) / Chhukung</span>
+              </div>
+              <div class="flex items-center gap-3 shrink-0">
+                <span class="hidden rounded-full border border-white/10 bg-[#090D12] px-3 py-1 font-elevation text-xs text-slate-300 sm:inline-block">4,410 m &rarr; ~5,050 m</span>
+                <svg class="accordion-chevron h-5 w-5 text-slate-400 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+              </div>
+            </summary>
+            <div class="border-t border-white/5 px-5 pb-5 pt-4 text-sm leading-relaxed text-slate-300 sm:px-6">
+              A vital second acclimatization rotation before entering the 5,000-meter zone. Ascend the steep switchbacks of Nangkartshang Hill (~5,050 m) or explore Chhukung Valley for jaw-dropping 360&deg; views of Makalu (8,485 m), Island Peak, and the towering Lhotse South Face. Descend back to Dingboche (4,410 m) for rest, hydration, and evening altitude telemetry.
+            </div>
+          </details>
+
+          <!-- Day 08 -->
+          <details class="group rounded-2xl border border-white/10 bg-[#111822]/90 transition-colors open:border-amber-500/35">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 sm:px-6">
+              <div class="flex flex-wrap items-center gap-3">
+                <span class="rounded-lg bg-amber-500/15 px-2.5 py-1 font-elevation text-xs font-semibold uppercase tracking-wider text-amber-400">Day 08</span>
+                <span class="font-semibold text-white">Dingboche to Lobuche (4,910 m) via Thukla Pass (4,830 m)</span>
+              </div>
+              <div class="flex items-center gap-3 shrink-0">
+                <span class="hidden rounded-full border border-white/10 bg-[#090D12] px-3 py-1 font-elevation text-xs text-slate-300 sm:inline-block">4,410 m &rarr; 4,910 m</span>
+                <svg class="accordion-chevron h-5 w-5 text-slate-400 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+              </div>
+            </summary>
+            <div class="border-t border-white/5 px-5 pb-5 pt-4 text-sm leading-relaxed text-slate-300 sm:px-6">
+              Traverse the broad high-altitude valley to Thukla for a warm tea break, then climb steadily up the terminal moraine to Thukla Pass (4,830 m). Pause in quiet reflection at the stone memorials honoring fallen Everest mountaineers and Sherpas before following the lateral moraine of the Khumbu Glacier into Lobuche (4,910 m). (~8.5 km | 5&ndash;6 hrs).
+            </div>
+          </details>
+
+          <!-- Day 09 -->
+          <details class="group rounded-2xl border border-amber-500/30 bg-[#111822]/90 transition-colors open:border-amber-400/60">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 sm:px-6">
+              <div class="flex flex-wrap items-center gap-3">
+                <span class="rounded-lg bg-amber-500 px-2.5 py-1 font-elevation text-xs font-bold uppercase tracking-wider text-slate-950">Day 09</span>
+                <span class="font-semibold text-white">Lobuche &rarr; Gorakshep (5,140 m) &rarr; Everest Base Camp (5,364 m)</span>
+              </div>
+              <div class="flex items-center gap-3 shrink-0">
+                <span class="hidden rounded-full border border-amber-500/40 bg-amber-500/10 px-3 py-1 font-elevation text-xs text-amber-300 sm:inline-block">5,364 m EBC</span>
+                <svg class="accordion-chevron h-5 w-5 text-amber-400 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+              </div>
+            </summary>
+            <div class="border-t border-white/5 px-5 pb-5 pt-4 text-sm leading-relaxed text-slate-300 sm:px-6">
+              The milestone day arrives. Trek across the rugged rocky moraine to Gorakshep (5,140 m), drop your main packs, and refuel with lunch. Push forward along the undulating glacier ridge to <strong class="text-amber-300">Everest Base Camp (5,364 m)</strong> right beneath the dramatic ice seracs of the Khumbu Icefall. Celebrate with your small group while our dedicated photographer captures raw high-res portraits and 4K video clips, then return to Gorakshep (5,140 m) for the night. (~12 km | 7&ndash;8 hrs).
+            </div>
+          </details>
+
+          <!-- Day 10 -->
+          <details class="group rounded-2xl border border-amber-500/30 bg-[#111822]/90 transition-colors open:border-amber-400/60">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 sm:px-6">
+              <div class="flex flex-wrap items-center gap-3">
+                <span class="rounded-lg bg-amber-500 px-2.5 py-1 font-elevation text-xs font-bold uppercase tracking-wider text-slate-950">Day 10</span>
+                <span class="font-semibold text-white">Pre-Dawn Kala Patthar Sunrise (5,550 m) &amp; Descent to Pheriche (4,370 m)</span>
+              </div>
+              <div class="flex items-center gap-3 shrink-0">
+                <span class="hidden rounded-full border border-amber-500/40 bg-amber-500/10 px-3 py-1 font-elevation text-xs text-amber-300 sm:inline-block">5,550 m High Point</span>
+                <svg class="accordion-chevron h-5 w-5 text-amber-400 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+              </div>
+            </summary>
+            <div class="border-t border-white/5 px-5 pb-5 pt-4 text-sm leading-relaxed text-slate-300 sm:px-6">
+              Begin a pre-dawn alpine start (~4:00 AM) under headlamps to climb the iconic viewpoint of <strong class="text-amber-300">Kala Patthar (5,550 m)</strong>. Watch the first golden rays of sunrise illuminate the full summit pyramid of Mt. Everest, Nuptse, and Pumori. Descend to Gorakshep for a hearty breakfast, pack up, and drop significant altitude down to Pheriche (4,370 m) for thicker oxygen and deep restorative sleep. (~14 km | 7&ndash;8 hrs).
+            </div>
+          </details>
+
+          <!-- Day 11 -->
+          <details class="group rounded-2xl border border-white/10 bg-[#111822]/90 transition-colors open:border-amber-500/35">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 sm:px-6">
+              <div class="flex flex-wrap items-center gap-3">
+                <span class="rounded-lg bg-amber-500/15 px-2.5 py-1 font-elevation text-xs font-semibold uppercase tracking-wider text-amber-400">Day 11</span>
+                <span class="font-semibold text-white">Pheriche to Namche Bazaar (3,440 m)</span>
+              </div>
+              <div class="flex items-center gap-3 shrink-0">
+                <span class="hidden rounded-full border border-white/10 bg-[#090D12] px-3 py-1 font-elevation text-xs text-slate-300 sm:inline-block">4,370 m &rarr; 3,440 m</span>
+                <svg class="accordion-chevron h-5 w-5 text-slate-400 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+              </div>
+            </summary>
+            <div class="border-t border-white/5 px-5 pb-5 pt-4 text-sm leading-relaxed text-slate-300 sm:px-6">
+              Retrace your steps down the Imja Khola valley past Pangboche and Tengboche, descending into lush pine forests and climbing back along the scenic contour trail into the vibrant warmth of Namche Bazaar (3,440 m). (~19 km | 6&ndash;7 hrs).
+            </div>
+          </details>
+
+          <!-- Day 12 -->
+          <details class="group rounded-2xl border border-white/10 bg-[#111822]/90 transition-colors open:border-amber-500/35">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 sm:px-6">
+              <div class="flex flex-wrap items-center gap-3">
+                <span class="rounded-lg bg-amber-500/15 px-2.5 py-1 font-elevation text-xs font-semibold uppercase tracking-wider text-amber-400">Day 12</span>
+                <span class="font-semibold text-white">Namche Bazaar to Lukla (2,860 m) &amp; Crew Farewell Dinner</span>
+              </div>
+              <div class="flex items-center gap-3 shrink-0">
+                <span class="hidden rounded-full border border-white/10 bg-[#090D12] px-3 py-1 font-elevation text-xs text-slate-300 sm:inline-block">3,440 m &rarr; 2,860 m</span>
+                <svg class="accordion-chevron h-5 w-5 text-slate-400 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+              </div>
+            </summary>
+            <div class="border-t border-white/5 px-5 pb-5 pt-4 text-sm leading-relaxed text-slate-300 sm:px-6">
+              Your final full day on the trail. Descend Namche Hill, recross the Hillary Bridge and Dudh Koshi suspension bridges through Monjo and Phakding, and complete the final uphill pull into Lukla (2,860 m). Celebrate your achievement over a warm farewell dinner with our Nepali Sherpa guide and porter crew. (~19 km | 6&ndash;7 hrs).
+            </div>
+          </details>
+
+          <!-- Day 13 -->
+          <details class="group rounded-2xl border border-white/10 bg-[#111822]/90 transition-colors open:border-amber-500/35">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 sm:px-6">
+              <div class="flex flex-wrap items-center gap-3">
+                <span class="rounded-lg bg-amber-500/15 px-2.5 py-1 font-elevation text-xs font-semibold uppercase tracking-wider text-amber-400">Day 13</span>
+                <span class="font-semibold text-white">Fly Lukla to Kathmandu / Ramechhap &amp; Hotel Check-In</span>
+              </div>
+              <div class="flex items-center gap-3 shrink-0">
+                <span class="hidden rounded-full border border-white/10 bg-[#090D12] px-3 py-1 font-elevation text-xs text-slate-300 sm:inline-block">2,860 m &rarr; 1,345 m</span>
+                <svg class="accordion-chevron h-5 w-5 text-slate-400 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+              </div>
+            </summary>
+            <div class="border-t border-white/5 px-5 pb-5 pt-4 text-sm leading-relaxed text-slate-300 sm:px-6">
+              Board your morning mountain flight from Lukla back to Kathmandu (or Ramechhap with our private road transfer back to Kathmandu). Check into your 3-star Thamel hotel, enjoy a long hot shower, rest, and explore Thamel's cafes and souvenir shops.
+            </div>
+          </details>
+
+          <!-- Day 14 -->
+          <details class="group rounded-2xl border border-white/10 bg-[#111822]/90 transition-colors open:border-amber-500/35">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 sm:px-6">
+              <div class="flex flex-wrap items-center gap-3">
+                <span class="rounded-lg bg-amber-500/15 px-2.5 py-1 font-elevation text-xs font-semibold uppercase tracking-wider text-amber-400">Day 14</span>
+                <span class="font-semibold text-white">Departure from Kathmandu</span>
+              </div>
+              <div class="flex items-center gap-3 shrink-0">
+                <span class="hidden rounded-full border border-white/10 bg-[#090D12] px-3 py-1 font-elevation text-xs text-slate-300 sm:inline-block">1,345 m</span>
+                <svg class="accordion-chevron h-5 w-5 text-slate-400 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+              </div>
+            </summary>
+            <div class="border-t border-white/5 px-5 pb-5 pt-4 text-sm leading-relaxed text-slate-300 sm:px-6">
+              Enjoy breakfast at the hotel followed by our scheduled airport drop-off at Tribhuvan International Airport (KTM) for your onward journey home, carrying lifelong memories above 5,000 meters.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. PRICING, OPTIONAL ADD-ONS, PAYMENT PLAN & BANK/UPI
+    ========================================================== -->
+    <section id="pricing" class="border-y border-white/10 bg-[#0C121A]/85 py-16 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <span class="font-elevation text-xs font-semibold uppercase tracking-[0.22em] text-amber-400">
+            Transparent Trek Tariff
+          </span>
+          <h2 class="mt-2 font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+            Pricing, Add-Ons &amp; Payment Schedule
+          </h2>
+          <p class="mt-3 text-sm text-slate-400 sm:text-base">
+            All-inclusive Kathmandu-to-Kathmandu small-group pricing with zero hidden charges.
+          </p>
+        </div>
+
+        <!-- Base Package Hero Card -->
+        <div class="mt-10 overflow-hidden rounded-3xl border border-amber-500/40 bg-gradient-to-br from-[#16202F] via-[#111822] to-[#0D131C] p-7 sm:p-10">
+          <div class="flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
+            <div>
+              <span class="inline-flex items-center rounded-full bg-amber-500/15 px-3.5 py-1 font-elevation text-xs uppercase tracking-widest text-amber-300">
+                Base Trek Package &bull; Spring 2027 (27 April 2027)
+              </span>
+              <div class="mt-4 flex flex-wrap items-baseline gap-3">
+                <span class="font-elevation text-5xl font-bold tracking-tight text-white sm:text-6xl">INR 1,03,000</span>
+                <span class="text-sm font-medium text-slate-400">per trekker (Kathmandu to Kathmandu)</span>
+              </div>
+              <p class="mt-3 max-w-2xl text-sm text-slate-300">
+                Includes round-trip Lukla flights, 2N Thamel 3-star hotel, 11N mountain teahouses, all 12 days of trail meals, permits, Indian Trek Leader, Nepali Sherpa Guide, and dedicated professional photographer with raw photos &amp; 4K clips.
+              </p>
+            </div>
+            <div class="flex flex-col gap-3 sm:flex-row lg:flex-col shrink-0">
+              <a
+                href="#BOOKING_FORM_LINK_HERE"
+                class="inline-flex items-center justify-center gap-2 rounded-xl bg-amber-500 px-7 py-4 text-base font-bold text-slate-950 shadow-lg shadow-amber-500/20 hover:bg-amber-400 transition-all"
+              >
+                Book Now
+              </a>
+              <a
+                href="https://wa.me/9779717012816?text=Hi%20The%205K%20Line!%20I%20am%20interested%20in%20the%20Everest%20Base%20Camp%20Trek%20(27%20April%202027)%20and%20would%20like%20to%20know%20more"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center rounded-xl border border-white/15 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white hover:border-emerald-400/40 hover:text-emerald-300 transition-all"
+              >
+                Clarify on WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Optional Add-Ons (4 Sleek Cards) -->
+        <div class="mt-12">
+          <h3 class="font-display text-xl font-bold text-white">Optional Add-Ons</h3>
+          <div class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <div class="rounded-2xl border border-white/10 bg-[#111822] p-5">
+              <p class="font-elevation text-lg font-semibold text-amber-400">+ INR 4,500</p>
+              <h4 class="mt-1 font-semibold text-white">Twin-Sharing Porter</h4>
+              <p class="mt-2 text-xs leading-relaxed text-slate-400">
+                1 porter shared by 2 trekkers. Strict max <strong class="text-slate-200">8 kg duffel per person</strong>. Must be confirmed 30+ days prior.
+              </p>
+            </div>
+
+            <div class="rounded-2xl border border-white/10 bg-[#111822] p-5">
+              <p class="font-elevation text-lg font-semibold text-amber-400">+ INR 8,500</p>
+              <h4 class="mt-1 font-semibold text-white">Solo Dedicated Porter</h4>
+              <p class="mt-2 text-xs leading-relaxed text-slate-400">
+                1 dedicated porter exclusively for 1 trekker. Strict max <strong class="text-slate-200">16 kg duffel</strong>. Must be confirmed 30+ days prior.
+              </p>
+            </div>
+
+            <div class="rounded-2xl border border-white/10 bg-[#111822] p-5">
+              <p class="font-elevation text-lg font-semibold text-amber-400">+ INR 2,000</p>
+              <h4 class="mt-1 font-semibold text-white">Private Edited Reel Pack</h4>
+              <p class="mt-2 text-xs leading-relaxed text-slate-400">
+                2 custom-edited, color-graded vertical 4K reels (15&ndash;30 seconds each), delivered within 10 days post-trek.
+              </p>
+            </div>
+
+            <div class="rounded-2xl border border-white/10 bg-[#111822] p-5">
+              <p class="font-elevation text-lg font-semibold text-amber-400">+ INR 2,000</p>
+              <h4 class="mt-1 font-semibold text-white">Kathmandu Solo Room Upgrade</h4>
+              <p class="mt-2 text-xs leading-relaxed text-slate-400">
+                Upgrade your 2 nights at our 3-star Thamel hotel in Kathmandu from twin-sharing to a private solo room.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3-Stage Payment Plan -->
+        <div class="mt-12">
+          <h3 class="font-display text-xl font-bold text-white">3-Stage Payment Plan</h3>
+          <div class="mt-5 grid gap-5 md:grid-cols-3">
+            <div class="rounded-2xl border border-white/10 bg-[#111822] p-6">
+              <span class="font-elevation text-xs uppercase tracking-widest text-amber-400">Tranche 1 &bull; At Registration</span>
+              <p class="mt-2 font-elevation text-3xl font-bold text-white">INR 20,000</p>
+              <p class="mt-2 text-sm text-slate-400">Seat Confirmation Token to lock your spot in the 6&ndash;10 trekker batch.</p>
+            </div>
+
+            <div class="rounded-2xl border border-white/10 bg-[#111822] p-6">
+              <span class="font-elevation text-xs uppercase tracking-widest text-amber-400">Tranche 2 &bull; 45 Days Prior</span>
+              <p class="mt-2 font-elevation text-3xl font-bold text-white">INR 50,000</p>
+              <p class="mt-2 text-sm text-slate-400">Mid-Term Installment for Lukla flight ticketing, permits, and hotel reservations.</p>
+            </div>
+
+            <div class="rounded-2xl border border-white/10 bg-[#111822] p-6">
+              <span class="font-elevation text-xs uppercase tracking-widest text-amber-400">Tranche 3 &bull; 30 Days Prior</span>
+              <p class="mt-2 font-elevation text-3xl font-bold text-white">INR 33,000 <span class="text-base font-normal text-amber-300">+ Add-Ons</span></p>
+              <p class="mt-2 text-sm text-slate-400">Final Balance including any selected porter, reel pack, or room upgrades.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Official Bank Transfer & UPI Details Placeholder Card -->
+        <div class="mt-12 rounded-3xl border border-white/15 bg-[#111822] p-6 sm:p-8">
+          <div class="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
+            <div class="max-w-2xl">
+              <span class="font-elevation text-xs uppercase tracking-widest text-amber-400">Direct Payment</span>
+              <h3 class="mt-1 font-display text-2xl font-bold text-white">Official Bank Transfer &amp; UPI Details</h3>
+              <p class="mt-2 text-sm text-slate-400">
+                Complete your Tranche 1 token transfer and upload the payment confirmation inside the registration form.
+              </p>
+
+              <dl class="mt-6 grid gap-3 sm:grid-cols-2 text-sm">
+                <div class="rounded-xl border border-white/10 bg-[#090D12]/80 px-4 py-3">
+                  <dt class="text-xs uppercase tracking-wider text-slate-400">Account Name</dt>
+                  <dd class="mt-1 font-mono font-semibold text-amber-300">[UPDATE LATER]</dd>
+                </div>
+                <div class="rounded-xl border border-white/10 bg-[#090D12]/80 px-4 py-3">
+                  <dt class="text-xs uppercase tracking-wider text-slate-400">Account Number</dt>
+                  <dd class="mt-1 font-mono font-semibold text-amber-300">[UPDATE LATER]</dd>
+                </div>
+                <div class="rounded-xl border border-white/10 bg-[#090D12]/80 px-4 py-3">
+                  <dt class="text-xs uppercase tracking-wider text-slate-400">IFSC Code</dt>
+                  <dd class="mt-1 font-mono font-semibold text-amber-300">[UPDATE LATER]</dd>
+                </div>
+                <div class="rounded-xl border border-white/10 bg-[#090D12]/80 px-4 py-3">
+                  <dt class="text-xs uppercase tracking-wider text-slate-400">Bank Name</dt>
+                  <dd class="mt-1 font-mono font-semibold text-amber-300">[UPDATE LATER]</dd>
+                </div>
+                <div class="rounded-xl border border-white/10 bg-[#090D12]/80 px-4 py-3 sm:col-span-2">
+                  <dt class="text-xs uppercase tracking-wider text-slate-400">UPI ID</dt>
+                  <dd class="mt-1 font-mono font-semibold text-amber-300">[UPDATE LATER]</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="flex flex-col items-stretch justify-center rounded-2xl border border-amber-500/25 bg-amber-500/5 p-6 lg:w-80">
+              <p class="text-sm font-semibold text-white">Ready to reserve your seat?</p>
+              <p class="mt-1.5 text-xs leading-relaxed text-slate-400">
+                Only 6&ndash;10 seats are available for the 27 April 2027 batch. Fill out the registration form to lock your spot.
+              </p>
+              <a
+                href="#BOOKING_FORM_LINK_HERE"
+                class="mt-5 inline-flex items-center justify-center rounded-xl bg-amber-500 px-5 py-3.5 text-center text-sm font-bold text-slate-950 shadow-lg shadow-amber-500/20 hover:bg-amber-400 transition-all"
+              >
+                Book Now (Fill Registration Form)
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. INCLUSIONS, EXCLUSIONS & ESSENTIAL TREK PREPARATION
+    ========================================================== -->
+    <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
+      <div class="max-w-3xl">
+        <span class="font-elevation text-xs font-semibold uppercase tracking-[0.22em] text-amber-400">
+          Clarity Before You Pack
+        </span>
+        <h2 class="mt-2 font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+          Inclusions, Exclusions &amp; Trek Preparation
+        </h2>
+      </div>
+
+      <!-- Side-by-Side Inclusions & Exclusions -->
+      <div class="mt-10 grid gap-6 lg:grid-cols-2">
+        <!-- Included Card (Emerald Accent) -->
+        <div class="rounded-3xl border border-emerald-500/25 bg-[#111822]/90 p-6 sm:p-8">
+          <div class="flex items-center gap-3">
+            <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-400">
+              <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+            </span>
+            <h3 class="font-display text-2xl font-bold text-white">What Is Included</h3>
+          </div>
+
+          <ul class="mt-6 space-y-3 text-sm text-slate-300">
+            <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-emerald-400"></span><span>Kathmandu airport pickup and drop-off transfers.</span></li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-emerald-400"></span><span>2 Nights accommodation in a 3-star Thamel hotel on B&amp;B (twin-sharing).</span></li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-emerald-400"></span><span>Round-trip Lukla domestic flights (including Ramechhap road transfers if rerouted).</span></li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-emerald-400"></span><span>11 Nights authentic mountain teahouse accommodation on the trail (twin-sharing).</span></li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-emerald-400"></span><span>All 12 days of trail meals (Breakfast, Lunch &amp; Dinner) on the trek.</span></li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-emerald-400"></span><span>Sagarmatha National Park Entry Permit &amp; Khumbu Pasang Lhamu Rural Municipality Permit.</span></li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-emerald-400"></span><span>Experienced certified Indian Trek Leader with daily SpO2 pulse oximeter &amp; altitude telemetry.</span></li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-emerald-400"></span><span>Licensed, Government-Authorized Nepali Sherpa Guide.</span></li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-emerald-400"></span><span>Dedicated full-time Outdoor Professional Photographer accompanying Days 01&ndash;14.</span></li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-emerald-400"></span><span>100% complimentary Google Drive access to all high-res raw trail photos &amp; uncompressed 4K video clips.</span></li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-emerald-400"></span><span>Comprehensive high-altitude first-aid kit &amp; emergency oxygen support protocol.</span></li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-emerald-400"></span><span>All applicable local government taxes, permit handling fees, and crew insurance.</span></li>
+          </ul>
+        </div>
+
+        <!-- Excluded Card (Amber/Rose Accent) -->
+        <div class="rounded-3xl border border-amber-500/25 bg-[#111822]/90 p-6 sm:p-8">
+          <div class="flex items-center gap-3">
+            <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-500/15 text-amber-400">
+              <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+              </svg>
+            </span>
+            <h3 class="font-display text-2xl font-bold text-white">What Is Excluded</h3>
+          </div>
+
+          <ul class="mt-6 space-y-3 text-sm text-slate-300">
+            <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-amber-400"></span><span>International flights to/from Kathmandu and Nepal entry visa (Indian citizens do not require a visa; valid Passport or Voter ID required).</span></li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-amber-400"></span><span>Lunches and dinners in Kathmandu.</span></li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-amber-400"></span><span>Optional add-ons (porter services, private edited reel pack, solo Kathmandu room upgrade).</span></li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-amber-400"></span><span>Mandatory high-altitude travel &amp; 6,000 m helicopter evacuation insurance.</span></li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-amber-400"></span><span>Bottled mineral water, boiled drinking water, soft drinks, energy drinks, and alcohol on the trail.</span></li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-amber-400"></span><span>Hot showers, device battery charging, and Wi-Fi at teahouses (~NPR 1,500&ndash;2,500/day out-of-pocket).</span></li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-amber-400"></span><span>Crew gratuities / tips for Sherpa guide &amp; porters (~INR 3,000&ndash;4,000 recommended per trekker).</span></li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-amber-400"></span><span>Extra hotel nights, meals, or helicopter charter expenses caused by Lukla weather delays or unforeseen natural events.</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Essential Trek Guardrails & Prep Highlights (4 Tiles) -->
+      <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-2xl border border-white/10 bg-[#111822]/90 p-5">
+          <span class="font-elevation text-xs uppercase tracking-widest text-amber-400">Baggage Limit</span>
+          <h4 class="mt-2 font-semibold text-white">Lukla 15 kg Strict Rule</h4>
+          <p class="mt-2 text-xs leading-relaxed text-slate-400">
+            10 kg main duffel + 5 kg cabin daypack for Lukla flights. Strictly <strong class="text-slate-200">8 kg max duffel</strong> if opting for a Twin-Sharing Porter.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-white/10 bg-[#111822]/90 p-5">
+          <span class="font-elevation text-xs uppercase tracking-widest text-amber-400">Alpine Layering</span>
+          <h4 class="mt-2 font-semibold text-white">-15&deg;C to -20&deg;C Windchill</h4>
+          <p class="mt-2 text-xs leading-relaxed text-slate-400">
+            4-layer system: merino base layer, fleece mid-layer, -15&deg;C rated down jacket, windproof/waterproof hardshell, thermal gloves &amp; gaiters.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-white/10 bg-[#111822]/90 p-5">
+          <span class="font-elevation text-xs uppercase tracking-widest text-amber-400">Fitness Prep</span>
+          <h4 class="mt-2 font-semibold text-white">4-Week Conditioning</h4>
+          <p class="mt-2 text-xs leading-relaxed text-slate-400">
+            Progressive aerobic cardio (45&ndash;60 min, 4&ndash;5x/week) paired with weighted stair climbs carrying an 8&ndash;10 kg backpack.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-amber-500/30 bg-[#111822]/90 p-5">
+          <span class="font-elevation text-xs uppercase tracking-widest text-amber-400">Mandatory Rule</span>
+          <h4 class="mt-2 font-semibold text-white">6,000 m Rescue Insurance</h4>
+          <p class="mt-2 text-xs leading-relaxed text-slate-400">
+            Valid high-altitude medical &amp; emergency helicopter evacuation insurance up to 6,000 m is mandatory. Submit policy <strong class="text-slate-200">15 days prior</strong>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. STANDARD TREKKING TERMS & CONDITIONS
+    ========================================================== -->
+    <section id="terms" class="border-y border-white/10 bg-[#0C121A]/85 py-16 sm:py-24">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+        <div class="text-center">
+          <span class="font-elevation text-xs font-semibold uppercase tracking-[0.22em] text-amber-400">
+            Policies &amp; Safety Standards
+          </span>
+          <h2 class="mt-2 font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+            Standard Trekking Terms &amp; Conditions
+          </h2>
+        </div>
+
+        <div class="mt-10 space-y-3">
+          <details open class="rounded-2xl border border-white/10 bg-[#111822] open:border-amber-500/35">
+            <summary class="flex cursor-pointer items-center justify-between px-6 py-4 font-semibold text-white">
+              <span>1. Cancellation &amp; Refund Policy</span>
+              <svg class="accordion-chevron h-5 w-5 text-slate-400 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="border-t border-white/5 px-6 pb-5 pt-4 text-sm leading-relaxed text-slate-300">
+              <ul class="list-disc space-y-1.5 pl-5">
+                <li><strong class="text-white">40+ days prior to departure:</strong> Full refund minus INR 15,000 non-refundable admin &amp; flight booking fee.</li>
+                <li><strong class="text-white">30&ndash;40 days prior to departure:</strong> 50% refund of the total trek tariff.</li>
+                <li><strong class="text-white">Under 30 days prior to departure:</strong> Strictly non-refundable.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="rounded-2xl border border-white/10 bg-[#111822] open:border-amber-500/35">
+            <summary class="flex cursor-pointer items-center justify-between px-6 py-4 font-semibold text-white">
+              <span>2. Lukla / Ramechhap Weather Delay Policy</span>
+              <svg class="accordion-chevron h-5 w-5 text-slate-400 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="border-t border-white/5 px-6 pb-5 pt-4 text-sm leading-relaxed text-slate-300">
+              Mountain flights into and out of Lukla are strictly weather-dependent and may be rerouted via Ramechhap (Manthali) or delayed due to cloud cover or wind. Any additional hotel nights, meals, or optional helicopter upgrades resulting from weather delays are borne by the trekker.
+            </div>
+          </details>
+
+          <details class="rounded-2xl border border-white/10 bg-[#111822] open:border-amber-500/35">
+            <summary class="flex cursor-pointer items-center justify-between px-6 py-4 font-semibold text-white">
+              <span>3. Trek Leader &amp; Sherpa Guide Safety Authority</span>
+              <svg class="accordion-chevron h-5 w-5 text-slate-400 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="border-t border-white/5 px-6 pb-5 pt-4 text-sm leading-relaxed text-slate-300">
+              The certified Indian Trek Leader and licensed Nepali Sherpa Guide hold absolute authority on trail safety, daily pacing, and mandatory descent protocols in the event of Acute Mountain Sickness (AMS), HAPE, or HACE symptoms. All trekkers agree to follow their safety directives without exception.
+            </div>
+          </details>
+
+          <details class="rounded-2xl border border-white/10 bg-[#111822] open:border-amber-500/35">
+            <summary class="flex cursor-pointer items-center justify-between px-6 py-4 font-semibold text-white">
+              <span>4. Baggage Weight Rules</span>
+              <svg class="accordion-chevron h-5 w-5 text-slate-400 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="border-t border-white/5 px-6 pb-5 pt-4 text-sm leading-relaxed text-slate-300">
+              Strict adherence to the Lukla airline 15 kg total baggage allowance (10 kg check-in duffel + 5 kg cabin daypack) and porter weight caps (8 kg per person for twin-sharing / 16 kg for solo porter) is mandatory for crew welfare and domestic flight compliance.
+            </div>
+          </details>
+
+          <details class="rounded-2xl border border-white/10 bg-[#111822] open:border-amber-500/35">
+            <summary class="flex cursor-pointer items-center justify-between px-6 py-4 font-semibold text-white">
+              <span>5. Media Usage Rights</span>
+              <svg class="accordion-chevron h-5 w-5 text-slate-400 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="border-t border-white/5 px-6 pb-5 pt-4 text-sm leading-relaxed text-slate-300">
+              Every trekker receives 100% complimentary access to all raw trail photos and uncompressed 4K video clips via Google Drive. The 5K Line retains the right to feature selected trail photography and video clips on its website and social media channels (@the5kline) unless a trekker opts out in writing prior to the trek.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         9. DEDICATED CONTACT US SECTION (NO FORM)
+    ========================================================== -->
+    <section id="contact" class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
+      <!-- Concierge Support Banner -->
+      <div class="rounded-3xl border border-white/10 bg-gradient-to-br from-[#141D2A] to-[#0E141E] p-7 sm:p-10">
+        <div class="max-w-3xl">
+          <span class="font-elevation text-xs font-semibold uppercase tracking-[0.22em] text-amber-400">
+            Direct Concierge Support
+          </span>
+          <h2 class="mt-2 font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+            Have Questions? Talk Directly to Your Trek Team
+          </h2>
+          <p class="mt-4 text-sm leading-relaxed text-slate-300 sm:text-base">
+            We offer 1-on-1 pre-trek assistance for flight planning, India&ndash;Nepal overland border transit (<strong class="text-white">Gorakhpur / Raxaul / Panitanki</strong> routes), gear list verification, and 6,000 m helicopter evacuation insurance policy review. Reach out directly&mdash;no bots, no waiting.
+          </p>
+        </div>
+
+        <!-- 3 Clickable Contact Cards (No Form) -->
+        <div class="mt-8 grid gap-5 md:grid-cols-3">
+          <!-- WhatsApp Card -->
+          <a
+            href="https://wa.me/9779717012816?text=Hi%20The%205K%20Line!%20I%20am%20interested%20in%20the%20Everest%20Base%20Camp%20Trek%20(27%20April%202027)%20and%20would%20like%20to%20know%20more"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group flex flex-col justify-between rounded-2xl border border-emerald-500/35 bg-emerald-500/10 p-6 transition-all hover:border-emerald-400 hover:bg-emerald-500/15"
+          >
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="font-elevation text-xs uppercase tracking-widest text-emerald-300">Fastest Response</span>
+                <svg class="h-6 w-6 fill-current text-emerald-400" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12.031 2C6.502 2 2.004 6.498 2.004 12.027c0 1.766.462 3.49 1.34 5.01L2 22l5.093-1.335a9.98 9.98 0 004.938 1.301h.004c5.527 0 10.025-4.498 10.025-10.027A9.97 9.97 0 0019.124 4.93 9.96 9.96 0 0012.031 2zm5.844 14.234c-.246.693-1.434 1.325-1.988 1.408-.506.076-1.15.108-1.857-.116-.429-.136-.98-.318-1.686-.623-2.968-1.28-4.906-4.267-5.054-4.464-.148-.197-1.206-1.605-1.206-3.062 0-1.457.762-2.173 1.033-2.469.271-.296.591-.37.788-.37.197 0 .394.002.567.01.182.009.426-.069.666.508.246.591.837 2.044.911 2.192.074.148.123.32.025.517-.099.197-.148.32-.296.493-.148.172-.311.385-.444.517-.148.148-.302.309-.13.605.172.296.766 1.263 1.644 2.046 1.13 1.007 2.083 1.32 2.379 1.468.296.148.468.123.64-.074.172-.197.739-.862.936-1.158.197-.296.394-.246.665-.148.271.099 1.724.813 2.02.961.296.148.493.222.567.345.074.123.074.714-.172 1.407z" />
+                </svg>
+              </div>
+              <h3 class="mt-4 font-display text-xl font-bold text-white">WhatsApp Chat</h3>
+              <p class="mt-1 font-elevation text-lg tracking-wide text-emerald-300">+977 9717012816</p>
+            </div>
+            <p class="mt-4 text-xs font-semibold text-emerald-200 group-hover:underline">Start pre-filled chat &rarr;</p>
+          </a>
+
+          <!-- Email Card -->
+          <a
+            href="mailto:thefivekline@gmail.com"
+            class="group flex flex-col justify-between rounded-2xl border border-white/10 bg-[#111822] p-6 transition-all hover:border-amber-500/40"
+          >
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="font-elevation text-xs uppercase tracking-widest text-slate-400">Email Concierge</span>
+                <svg class="h-6 w-6 text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+                </svg>
+              </div>
+              <h3 class="mt-4 font-display text-xl font-bold text-white">Email Us</h3>
+              <p class="mt-1 text-sm font-medium text-amber-300 break-all">thefivekline@gmail.com</p>
+            </div>
+            <p class="mt-4 text-xs font-semibold text-slate-300 group-hover:text-amber-300">Send an email &rarr;</p>
+          </a>
+
+          <!-- Instagram Card -->
+          <a
+            href="https://instagram.com/the5kline"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group flex flex-col justify-between rounded-2xl border border-white/10 bg-[#111822] p-6 transition-all hover:border-amber-500/40"
+          >
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="font-elevation text-xs uppercase tracking-widest text-slate-400">Instagram Community</span>
+                <svg class="h-6 w-6 text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                  <rect x="2.5" y="2.5" width="19" height="19" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                </svg>
+              </div>
+              <h3 class="mt-4 font-display text-xl font-bold text-white">Follow on Instagram</h3>
+              <p class="mt-1 font-elevation text-lg tracking-wide text-amber-300">@the5kline</p>
+            </div>
+            <p class="mt-4 text-xs font-semibold text-slate-300 group-hover:text-amber-300">View trail stories &rarr;</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================== -->
+  <footer class="border-t border-white/10 bg-[#070A0E] py-12">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
+        <div class="flex items-center gap-3.5">
+          <div class="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-white/15 bg-[#111822]">
+            <img
+              src="./logo.png"
+              alt="The 5K Line Logo"
+              class="h-full w-full object-contain p-1"
+              onerror="this.style.display='none'"
+            />
+          </div>
+          <div>
+            <p class="font-display text-lg font-extrabold tracking-wider text-white">THE 5K LINE</p>
+            <p class="text-xs text-slate-400">Authentic High-Altitude Himalayan Treks Above 5,000 Meters</p>
+          </div>
+        </div>
+
+        <nav class="flex flex-wrap gap-x-6 gap-y-2 text-sm text-slate-400">
+          <a href="#about" class="hover:text-amber-400 transition-colors">About</a>
+          <a href="#itinerary" class="hover:text-amber-400 transition-colors">Itinerary</a>
+          <a href="#gallery" class="hover:text-amber-400 transition-colors">Gallery</a>
+          <a href="#pricing" class="hover:text-amber-400 transition-colors">Pricing</a>
+          <a href="#terms" class="hover:text-amber-400 transition-colors">Terms</a>
+          <a href="#contact" class="hover:text-amber-400 transition-colors">Contact</a>
+        </nav>
+      </div>
+
+      <div class="mt-8 flex flex-col gap-2 border-t border-white/10 pt-6 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+        <p>&copy; 2027 The 5K Line. All rights reserved.</p>
+        <p>Everest Base Camp (5,364 m) &amp; Kala Patthar (5,550 m) Trek &bull; Spring 2027</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       STICKY FLOATING BOTTOM-RIGHT WHATSAPP BUTTON
+  ========================================================== -->
+  <a
+    href="https://wa.me/9779717012816?text=Hi%20The%205K%20Line!%20I%20am%20interested%20in%20the%20Everest%20Base%20Camp%20Trek%20(27%20April%202027)%20and%20would%20like%20to%20know%20more"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with The 5K Line on WhatsApp"
+    class="whatsapp-pulse fixed bottom-5 right-5 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-emerald-500 text-white shadow-2xl shadow-emerald-500/30 transition-transform hover:scale-105 hover:bg-emerald-400 sm:bottom-6 sm:right-6"
+  >
+    <svg class="h-7 w-7 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12.031 2C6.502 2 2.004 6.498 2.004 12.027c0 1.766.462 3.49 1.34 5.01L2 22l5.093-1.335a9.98 9.98 0 004.938 1.301h.004c5.527 0 10.025-4.498 10.025-10.027A9.97 9.97 0 0019.124 4.93 9.96 9.96 0 0012.031 2zm5.844 14.234c-.246.693-1.434 1.325-1.988 1.408-.506.076-1.15.108-1.857-.116-.429-.136-.98-.318-1.686-.623-2.968-1.28-4.906-4.267-5.054-4.464-.148-.197-1.206-1.605-1.206-3.062 0-1.457.762-2.173 1.033-2.469.271-.296.591-.37.788-.37.197 0 .394.002.567.01.182.009.426-.069.666.508.246.591.837 2.044.911 2.192.074.148.123.32.025.517-.099.197-.148.32-.296.493-.148.172-.311.385-.444.517-.148.148-.302.309-.13.605.172.296.766 1.263 1.644 2.046 1.13 1.007 2.083 1.32 2.379 1.468.296.148.468.123.64-.074.172-.197.739-.862.936-1.158.197-.296.394-.246.665-.148.271.099 1.724.813 2.02.961.296.148.493.222.567.345.074.123.074.714-.172 1.407z" />
+    </svg>
+  </a>
+
+  <!-- =========================================================
+       MINIMAL VANILLA JS (Mobile Menu & Itinerary Filter)
+  ========================================================== -->
+  <script>
+    (function () {
+      // Mobile menu toggle
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+      const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener('click', function () {
+          const isHidden = mobileMenu.classList.toggle('hidden');
+          menuBtn.setAttribute('aria-expanded', String(!isHidden));
+          iconOpen.classList.toggle('hidden', !isHidden);
+          iconClose.classList.toggle('hidden', isHidden);
+        });
+
+        mobileLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileMenu.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+            iconOpen.classList.remove('hidden');
+            iconClose.classList.add('hidden');
+          });
+        });
+      }
+
+      // Lightweight Itinerary View Filter (View Both / Quick-Glance / Detailed Briefings)
+      const tabs = document.querySelectorAll('.itinerary-tab');
+      const quickSection = document.getElementById('itinerary-quick');
+      const detailedSection = document.getElementById('itinerary-detailed');
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          const view = tab.getAttribute('data-view');
+
+          tabs.forEach(function (btn) {
+            btn.classList.remove('bg-amber-500', 'text-slate-950', 'font-bold');
+            btn.classList.add('text-slate-300', 'font-semibold');
+          });
+          tab.classList.add('bg-amber-500', 'text-slate-950', 'font-bold');
+          tab.classList.remove('text-slate-300', 'font-semibold');
+
+          if (view === 'all') {
+            quickSection.classList.remove('hidden');
+            detailedSection.classList.remove('hidden');
+          } else if (view === 'quick') {
+            quickSection.classList.remove('hidden');
+            detailedSection.classList.add('hidden');
+          } else if (view === 'detailed') {
+            quickSection.classList.add('hidden');
+            detailedSection.classList.remove('hidden');
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
