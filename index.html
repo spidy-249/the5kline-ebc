@@ -1,1 +1,1909 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THE 5K LINE — Founding Batch 01 | EBC (5,364M) &amp; Kala Patthar (5,550M)</title>
+  <meta name="description" content="Join The 5K Line Founding Batch 01 (27 April 2027) for an unmerged 6–10 trekker Everest Base Camp & Kala Patthar expedition with dual Indian + Sherpa leadership and a full-time 4K photographer included free." />
+  <meta property="og:title" content="THE 5K LINE — Above 5,000m. Zero Tourist Herds." />
+  <meta property="og:description" content="Founding Batch 01 • 27 April 2027 • Strictly 6–10 Trekkers • Dual Leadership + Free 4K Raw Photographer." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Bricolage Grotesque"', 'system-ui', 'sans-serif'],
+            sans: ['"Space Grotesk"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+          },
+          colors: {
+            chalk: '#F2F4F0',
+            concrete: '#E6EAE3',
+            carbon: '#0F1110',
+            carboncard: '#181B19',
+            volt: '#C8FF2E',
+            voltdark: '#A8DC14',
+            cobalt: '#2563EB',
+            signal: '#FF4D29',
+            ash: '#5A635E',
+            gridline: '#CFD5CC',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #F2F4F0;
+      color: #0F1110;
+      font-family: 'Space Grotesk', system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+    .tech-grid {
+      background-color: #F2F4F0;
+      background-image:
+        linear-gradient(to right, rgba(15, 17, 16, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 17, 16, 0.05) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+    .carbon-grid {
+      background-color: #0F1110;
+      background-image:
+        radial-gradient(circle at 85% 15%, rgba(200, 255, 46, 0.11) 0%, transparent 40%),
+        radial-gradient(circle at 12% 85%, rgba(37, 99, 235, 0.16) 0%, transparent 42%),
+        linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+      background-size: auto, auto, 36px 36px, 36px 36px;
+    }
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marquee 30s linear infinite;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body id="top" class="tech-grid antialiased selection:bg-volt selection:text-carbon">
 
+  <!-- ================= GORPCORE TECHNICAL HEADER ================= -->
+  <header class="sticky top-0 z-40 border-b border-carbon/15 bg-chalk/90 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
+      <a href="#top" class="flex items-center gap-3 group shrink-0">
+        <div class="flex h-10 w-10 items-center justify-center rounded-lg border-2 border-carbon bg-carbon text-volt">
+          <svg viewBox="0 0 40 40" class="h-7 w-7" fill="none" aria-hidden="true">
+            <path d="M5 29L15.5 12L22.5 23L27.5 15L35 29" stroke="#F2F4F0" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="miter"/>
+            <line x1="4" y1="21" x2="36" y2="21" stroke="#C8FF2E" stroke-width="1.8" stroke-dasharray="3 2"/>
+            <rect x="14" y="10.5" width="3" height="3" fill="#C8FF2E"/>
+          </svg>
+        </div>
+        <div class="leading-none">
+          <div class="font-display text-base font-extrabold tracking-tight text-carbon group-hover:text-cobalt transition-colors">THE 5K LINE</div>
+          <div class="mt-0.5 font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-ash">BATCH 01 // 5,000M+</div>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-6 font-mono text-xs font-semibold uppercase tracking-wider text-ash" aria-label="Primary">
+        <a href="#difference" class="hover:text-carbon transition-colors">01.Why Us</a>
+        <a href="#crew" class="hover:text-carbon transition-colors">02.Crew</a>
+        <a href="#itinerary" class="hover:text-carbon transition-colors">03.Route</a>
+        <a href="#pricing" class="hover:text-carbon transition-colors">04.Tariff</a>
+        <a href="#prep" class="hover:text-carbon transition-colors">05.Safety</a>
+        <a href="#faq" class="hover:text-carbon transition-colors">06.FAQ</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button type="button" data-open-call
+                class="hidden sm:inline-flex items-center gap-1.5 rounded-lg border border-carbon/25 bg-white px-3 py-2 font-mono text-[11px] font-bold uppercase tracking-wider text-carbon hover:bg-concrete transition-colors">
+          <i data-lucide="video" class="h-3.5 w-3.5 text-cobalt"></i>
+          <span>15m Call</span>
+        </button>
+        <a href="https://tally.so/r/GezJrz"
+           target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-1.5 rounded-lg border-2 border-carbon bg-volt px-4 py-2 font-mono text-[11px] font-extrabold uppercase tracking-wider text-carbon hover:bg-voltdark transition-colors shadow-[2px_2px_0px_#0F1110]">
+          <span>Lock Spot</span>
+          <i data-lucide="arrow-up-right" class="h-3.5 w-3.5"></i>
+        </a>
+        <button type="button" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false"
+                class="inline-flex lg:hidden items-center justify-center rounded-lg border border-carbon/25 bg-white p-2 text-carbon hover:bg-concrete">
+          <i data-lucide="menu" id="menu-icon-open" class="h-5 w-5"></i>
+          <i data-lucide="x" id="menu-icon-close" class="h-5 w-5 hidden"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobile-menu" class="hidden border-t border-carbon/15 bg-chalk px-4 pb-4 pt-3 lg:hidden">
+      <div class="flex flex-col gap-1.5 font-mono text-xs font-semibold uppercase tracking-wider text-ash">
+        <a href="#difference" class="mobile-nav-link rounded-lg px-3 py-2 hover:bg-concrete hover:text-carbon">01. Why 5K Line</a>
+        <a href="#crew" class="mobile-nav-link rounded-lg px-3 py-2 hover:bg-concrete hover:text-carbon">02. Founding Crew</a>
+        <a href="#itinerary" class="mobile-nav-link rounded-lg px-3 py-2 hover:bg-concrete hover:text-carbon">03. 14-Day Route &amp; Elevation</a>
+        <a href="#gallery" class="mobile-nav-link rounded-lg px-3 py-2 hover:bg-concrete hover:text-carbon">04. Route Preview Frames</a>
+        <a href="#pricing" class="mobile-nav-link rounded-lg px-3 py-2 hover:bg-concrete hover:text-carbon">05. Tariff &amp; Loadout</a>
+        <a href="#prep" class="mobile-nav-link rounded-lg px-3 py-2 hover:bg-concrete hover:text-carbon">06. Safety &amp; Prep</a>
+        <a href="#faq" class="mobile-nav-link rounded-lg px-3 py-2 hover:bg-concrete hover:text-carbon">07. India-Specific FAQ</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= HIGH-ENERGY FOUNDING BATCH 01 HERO ================= -->
+  <section class="relative overflow-hidden bg-carbon text-chalk">
+    <div class="absolute inset-0 z-0">
+      <img src="./images/hero.jpg"
+           alt="Everest, Lhotse, and Nuptse glowing at golden hour above the Khumbu Glacier"
+           class="h-full w-full object-cover object-center opacity-60 contrast-110" />
+      <div class="absolute inset-0 bg-gradient-to-t from-carbon via-carbon/45 to-carbon/50"></div>
+      <div class="absolute inset-0 bg-gradient-to-r from-carbon/90 via-carbon/40 to-transparent"></div>
+    </div>
+
+    <div class="relative z-10 mx-auto max-w-7xl px-4 pb-12 pt-14 sm:px-6 sm:pt-20 lg:px-8 lg:pb-16 lg:pt-24">
+      <!-- Telemetry Badges -->
+      <div class="flex flex-wrap items-center gap-2.5 font-mono text-[11px] font-semibold uppercase tracking-wider">
+        <span class="inline-flex items-center gap-1.5 rounded-md bg-volt px-2.5 py-1 text-carbon font-extrabold">
+          <span class="h-1.5 w-1.5 rounded-full bg-carbon"></span>
+          FOUNDING BATCH 01 • 27 APR 2027
+        </span>
+        <span class="rounded-md border border-white/20 bg-carbon/70 px-2.5 py-1 text-chalk/90 backdrop-blur-md">
+          27°59′N 86°51′E // KHUMBU
+        </span>
+        <span class="rounded-md border border-signal/50 bg-signal/20 px-2.5 py-1 text-[#FF9B85] backdrop-blur-md">
+          ● REC 4K RAW INCLUDED FREE
+        </span>
+      </div>
+
+      <h1 class="mt-6 max-w-4xl font-display text-4xl font-extrabold uppercase tracking-[-0.03em] text-chalk sm:text-6xl lg:text-[70px] leading-[0.98]">
+        Everest Base Camp.<br />
+        <span class="text-volt">Zero tourist herds.</span>
+      </h1>
+
+      <div class="mt-4 inline-flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-xs font-bold uppercase tracking-wider text-chalk/90 sm:text-sm">
+        <span class="text-volt">5,364M EBC + 5,550M KALA PATTHAR</span>
+        <span class="text-white/30">•</span>
+        <span>14 DAYS</span>
+        <span class="text-white/30">•</span>
+        <span>6–10 PAX MAX</span>
+      </div>
+
+      <p class="mt-5 max-w-2xl text-base leading-relaxed text-chalk/85 sm:text-lg">
+        Our inaugural <strong class="text-volt font-semibold">Founding Batch 01</strong>: 14 days to <strong class="text-chalk font-semibold">Everest Base Camp (5,364 m)</strong> &amp; <strong class="text-chalk font-semibold">Kala Patthar (5,550 m)</strong> with strictly <strong class="text-chalk font-semibold">6–10 people</strong>. Founder-led from Kathmandu to the Icefall, with a Certified Indian Trek Leader, Licensed Nepali Sherpa Guide, and a full-time 4K photographer included free.
+      </p>
+
+      <p class="mt-6 font-mono text-xs text-chalk/80">
+        Have doubts or questions?
+        <a href="https://wa.me/9779717012816?text=Hi%20The%205K%20Line!%20I%20have%20a%20few%20questions%20before%20booking%20Founding%20Batch%2001%20(27%20April%202027)."
+           target="_blank" rel="noopener noreferrer"
+           class="text-volt underline underline-offset-4 hover:text-voltdark">
+          Confirm everything via WhatsApp call or text
+        </a>
+        before booking.
+      </p>
+
+      <div class="mt-3.5 flex flex-wrap items-center gap-3.5">
+        <a href="https://tally.so/r/GezJrz"
+           target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 rounded-xl border-2 border-volt bg-volt px-6 py-3.5 font-mono text-xs font-extrabold uppercase tracking-wider text-carbon hover:bg-voltdark transition-all shadow-[4px_4px_0px_rgba(255,255,255,0.2)]">
+          <span>Reserve Seat • ₹20,000 Token</span>
+          <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
+        </a>
+        <a href="./EBC.pdf"
+           download="The-5K-Line-EBC-2027-Dossier.pdf"
+           class="inline-flex items-center gap-2 rounded-xl border border-white/30 bg-carbon/75 px-5 py-3.5 font-mono text-xs font-bold uppercase tracking-wider text-chalk backdrop-blur-md hover:border-volt hover:text-volt transition-colors">
+          <i data-lucide="file-down" class="h-4 w-4 text-volt"></i>
+          <span>Download Dossier (PDF)</span>
+        </a>
+        <button type="button" data-open-call
+                class="inline-flex items-center gap-2 rounded-xl border border-white/30 bg-carbon/75 px-5 py-3.5 font-mono text-xs font-bold uppercase tracking-wider text-chalk backdrop-blur-md hover:border-volt hover:text-volt transition-colors">
+          <i data-lucide="video" class="h-4 w-4 text-volt"></i>
+          <span>Book 15-Min Leader Intro Call</span>
+        </button>
+      </div>
+
+      <!-- Technical Spec Cards -->
+      <div class="mt-12 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+        <div class="rounded-xl border border-white/15 bg-carbon/80 p-4 backdrop-blur-md">
+          <div class="font-mono text-[10px] uppercase tracking-widest text-chalk/55">01 // LAUNCH</div>
+          <div class="mt-1 font-mono text-base font-bold text-chalk tabular-nums">27 APR 2027</div>
+          <div class="mt-0.5 text-xs text-chalk/65">Founding Batch 01</div>
+        </div>
+        <div class="rounded-xl border border-white/15 bg-carbon/80 p-4 backdrop-blur-md">
+          <div class="font-mono text-[10px] uppercase tracking-widest text-chalk/55">02 // LENGTH</div>
+          <div class="mt-1 font-mono text-base font-bold text-chalk tabular-nums">14D / 13N</div>
+          <div class="mt-0.5 text-xs text-chalk/65">2 Acclim. Days</div>
+        </div>
+        <div class="rounded-xl border border-white/15 bg-carbon/80 p-4 backdrop-blur-md">
+          <div class="font-mono text-[10px] uppercase tracking-widest text-chalk/55">03 // PEAK</div>
+          <div class="mt-1 font-mono text-base font-bold text-volt tabular-nums">5,550 M</div>
+          <div class="mt-0.5 text-xs text-chalk/65">Kala Patthar</div>
+        </div>
+        <div class="rounded-xl border border-white/15 bg-carbon/80 p-4 backdrop-blur-md">
+          <div class="font-mono text-[10px] uppercase tracking-widest text-chalk/55">04 // CREW CAP</div>
+          <div class="mt-1 font-mono text-base font-bold text-chalk tabular-nums">6–10 PAX</div>
+          <div class="mt-0.5 text-xs text-chalk/65">Unmerged Only</div>
+        </div>
+        <div class="col-span-2 sm:col-span-1 rounded-xl border-2 border-volt/70 bg-carboncard/95 p-4 backdrop-blur-md">
+          <div class="font-mono text-[10px] uppercase tracking-widest text-volt">05 // ALL-IN</div>
+          <div class="mt-1 font-mono text-base font-bold text-chalk tabular-nums">₹1,03,000</div>
+          <div class="mt-0.5 text-xs text-chalk/75">Flights + Meals + 4K</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Kinetic Ticker Tape -->
+    <div class="border-y border-white/15 bg-volt py-2.5 text-carbon overflow-hidden">
+      <div class="marquee-track font-mono text-xs font-extrabold uppercase tracking-widest">
+        <span class="mx-6">FOUNDING BATCH 01 • SPRING 2027</span>
+        <span class="mx-6">✦</span>
+        <span class="mx-6">5,364M EVEREST BASE CAMP</span>
+        <span class="mx-6">✦</span>
+        <span class="mx-6">5,550M KALA PATTHAR SUNRISE</span>
+        <span class="mx-6">✦</span>
+        <span class="mx-6">STRICTLY 6–10 TREKKERS</span>
+        <span class="mx-6">✦</span>
+        <span class="mx-6">FREE RAW STILLS + 4K TRAIL CLIPS</span>
+        <span class="mx-6">✦</span>
+        <span class="mx-6">15-MIN VIDEO CALL BEFORE YOU PAY</span>
+        <span class="mx-6">✦</span>
+        <span class="mx-6">FOUNDING BATCH 01 • SPRING 2027</span>
+        <span class="mx-6">✦</span>
+        <span class="mx-6">5,364M EVEREST BASE CAMP</span>
+        <span class="mx-6">✦</span>
+        <span class="mx-6">5,550M KALA PATTHAR SUNRISE</span>
+        <span class="mx-6">✦</span>
+        <span class="mx-6">STRICTLY 6–10 TREKKERS</span>
+        <span class="mx-6">✦</span>
+        <span class="mx-6">FREE RAW STILLS + 4K TRAIL CLIPS</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 01: WHY THE 5K LINE ================= -->
+  <section id="difference" class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-22">
+    <div class="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
+      <div class="max-w-2xl">
+        <div class="inline-flex items-center gap-2 font-mono text-xs font-bold uppercase tracking-widest text-cobalt">
+          <span>[01]</span><span>ANTI-COMMERCIAL EXPEDITIONS</span>
+        </div>
+        <h2 class="mt-2 font-display text-3xl font-extrabold tracking-tight text-carbon sm:text-5xl leading-[1.05]">
+          Why we don’t run 30-person trekking factories.
+        </h2>
+        <p class="mt-3 text-sm leading-relaxed text-ash sm:text-base">
+          Big Indian trekking operators scale by herding 25–30 strangers into one dining hall. We started The 5K Line so our inaugural batch gets better teahouse rooms at 5,000 m, real altitude mentorship, and a dedicated photographer documenting the entire Khumbu push.
+        </p>
+      </div>
+      <div class="inline-flex items-center gap-2 rounded-lg border border-carbon/20 bg-white px-4 py-2.5 font-mono text-[11px] font-bold uppercase tracking-wider text-carbon shadow-[3px_3px_0px_#0F1110] self-start lg:self-auto">
+        <i data-lucide="activity" class="h-4 w-4 text-cobalt shrink-0"></i>
+        <span>Daily SpO2 + HR Telemetry</span>
+      </div>
+    </div>
+
+    <!-- 3 Gorpcore Pillar Cards -->
+    <div class="mt-10 grid gap-5 md:grid-cols-3">
+      <article class="rounded-2xl border-2 border-carbon bg-white p-6 shadow-[4px_4px_0px_#0F1110]">
+        <div class="flex items-center justify-between">
+          <span class="rounded-md bg-carbon px-2.5 py-1 font-mono text-[11px] font-bold text-volt">01 // MICRO-BATCH</span>
+          <i data-lucide="users" class="h-5 w-5 text-carbon"></i>
+        </div>
+        <h3 class="mt-5 font-display text-2xl font-extrabold text-carbon">6–10 Trekkers. Never Merged.</h3>
+        <p class="mt-2 text-sm leading-relaxed text-ash">
+          Private, cohesive crew from Day 01 to Day 14. Faster meals, quieter trails, better teahouse rooms at Lobuche &amp; Gorakshep, and zero waiting on 25 strangers.
+        </p>
+      </article>
+
+      <article class="rounded-2xl border-2 border-carbon bg-white p-6 shadow-[4px_4px_0px_#0F1110]">
+        <div class="flex items-center justify-between">
+          <span class="rounded-md bg-cobalt px-2.5 py-1 font-mono text-[11px] font-bold text-white">02 // DUAL LEAD</span>
+          <i data-lucide="shield-check" class="h-5 w-5 text-cobalt"></i>
+        </div>
+        <h3 class="mt-5 font-display text-2xl font-extrabold text-carbon">Indian Leader + Sherpa Guide</h3>
+        <p class="mt-2 text-sm leading-relaxed text-ash">
+          Certified Indian Trek Leader (daily pulse-oximeter SpO2 tracking &amp; pacing) teamed up with a Licensed, Government-Authorized Nepali Sherpa Guide.
+        </p>
+      </article>
+
+      <article class="rounded-2xl border-2 border-carbon bg-volt p-6 shadow-[4px_4px_0px_#0F1110]">
+        <div class="flex items-center justify-between">
+          <span class="rounded-md bg-carbon px-2.5 py-1 font-mono text-[11px] font-bold text-volt">03 // INCLUDED FREE</span>
+          <i data-lucide="camera" class="h-5 w-5 text-carbon"></i>
+        </div>
+        <h3 class="mt-5 font-display text-2xl font-extrabold text-carbon">Full-Time 4K Photographer</h3>
+        <p class="mt-2 text-sm leading-relaxed text-carbon/80">
+          Put your phone away and live the climb. A dedicated outdoor photographer shoots Days 01–14—you get free Google Drive access to all raw stills &amp; uncompressed 4K clips.
+        </p>
+      </article>
+    </div>
+
+    <!-- Vibe Check: Built For / Skip If -->
+    <div class="mt-8 grid gap-5 md:grid-cols-2">
+      <div class="rounded-2xl border border-carbon/20 bg-white p-6">
+        <div class="font-mono text-xs font-extrabold uppercase tracking-widest text-cobalt">✓ VIBE CHECK: THIS BATCH IS FOR YOU IF…</div>
+        <ul class="mt-3.5 space-y-2.5 text-sm text-carbon">
+          <li class="flex gap-2.5"><span class="font-mono font-bold text-cobalt">01</span><span>You want real mountain depth and a tight 6–10 person crew—not a corporate picnic in the Khumbu.</span></li>
+          <li class="flex gap-2.5"><span class="font-mono font-bold text-cobalt">02</span><span>You actually respect altitude science (2 acclimatization days + evening SpO2 checks).</span></li>
+          <li class="flex gap-2.5"><span class="font-mono font-bold text-cobalt">03</span><span>You want crisp raw stills &amp; 4K footage of your climb without paying extra or holding a selfie stick all day.</span></li>
+        </ul>
+      </div>
+      <div class="rounded-2xl border border-carbon/20 bg-concrete p-6">
+        <div class="font-mono text-xs font-extrabold uppercase tracking-widest text-signal">× SKIP THIS BATCH IF…</div>
+        <ul class="mt-3.5 space-y-2.5 text-sm text-ash">
+          <li class="flex gap-2.5"><span class="font-mono font-bold text-signal">01</span><span>You’re hunting for the cheapest mass-market budget deal with 25–30 trekkers per batch.</span></li>
+          <li class="flex gap-2.5"><span class="font-mono font-bold text-signal">02</span><span>You want to race ahead and ignore mandatory Trek Leader / Sherpa AMS safety calls.</span></li>
+          <li class="flex gap-2.5"><span class="font-mono font-bold text-signal">03</span><span>You aren’t down for 4 weeks of cardio + weighted stair prep before landing in Kathmandu.</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Comparison Matrix -->
+    <div class="mt-8 overflow-hidden rounded-2xl border-2 border-carbon bg-white shadow-[4px_4px_0px_#0F1110]">
+      <div class="border-b-2 border-carbon bg-carbon px-5 py-3.5 text-chalk flex flex-wrap items-center justify-between gap-2">
+        <h3 class="font-display text-base font-extrabold uppercase tracking-wider">THE 5K LINE VS. MASS-MARKET OPERATORS</h3>
+        <span class="font-mono text-[11px] text-volt">SIDE-BY-SIDE SPEC</span>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-sm">
+          <thead>
+            <tr class="border-b border-carbon/15 bg-concrete font-mono text-[11px] uppercase tracking-wider text-ash">
+              <th class="px-5 py-3.5 font-bold">Metric</th>
+              <th class="px-5 py-3.5 font-extrabold text-carbon bg-volt/35">The 5K Line</th>
+              <th class="px-5 py-3.5 font-bold">Mass-Market Operators</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-carbon/10 text-sm">
+            <tr>
+              <td class="px-5 py-3.5 font-bold text-carbon">Group Cap</td>
+              <td class="px-5 py-3.5 font-semibold text-carbon bg-volt/15">6–10 trekkers, strictly unmerged private crew</td>
+              <td class="px-5 py-3.5 text-ash">20–30+ trekkers, frequently merged batches</td>
+            </tr>
+            <tr>
+              <td class="px-5 py-3.5 font-bold text-carbon">Leadership</td>
+              <td class="px-5 py-3.5 font-semibold text-carbon bg-volt/15">Certified Indian Trek Leader + Licensed Nepali Sherpa Guide</td>
+              <td class="px-5 py-3.5 text-ash">Rotating local guides with stretched ratios</td>
+            </tr>
+            <tr>
+              <td class="px-5 py-3.5 font-bold text-carbon">Media &amp; 4K</td>
+              <td class="px-5 py-3.5 font-semibold text-carbon bg-volt/15">Full-time outdoor photographer Days 01–14 (Raw + 4K free)</td>
+              <td class="px-5 py-3.5 text-ash">Not included, or quick phone snaps</td>
+            </tr>
+            <tr>
+              <td class="px-5 py-3.5 font-bold text-carbon">Acclimatization</td>
+              <td class="px-5 py-3.5 font-semibold text-carbon bg-volt/15">2 rotations (Namche 3,880 m &amp; Dingboche ~5,050 m) + daily SpO2</td>
+              <td class="px-5 py-3.5 text-ash">Rigid schedules with less personal pacing above 4,500 m</td>
+            </tr>
+            <tr>
+              <td class="px-5 py-3.5 font-bold text-carbon">Pre-Trek Help</td>
+              <td class="px-5 py-3.5 font-semibold text-carbon bg-volt/15">1-on-1 border transit (Gorakhpur/Raxaul/Panitanki), gear &amp; 6,000 m rescue insurance check</td>
+              <td class="px-5 py-3.5 text-ash">Automated PDFs &amp; ticket queues</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 02: FOUNDING BATCH 01 & MEET THE CREW ================= -->
+  <section id="crew" class="border-t-2 border-carbon bg-concrete py-16 lg:py-22">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
+        <div class="max-w-2xl">
+          <div class="font-mono text-xs font-bold uppercase tracking-widest text-cobalt">[02] INAUGURAL EXPEDITION // FOUNDING CREW</div>
+          <h2 class="mt-2 font-display text-3xl font-extrabold tracking-tight text-carbon sm:text-5xl">
+            Why join Founding Batch 01?
+          </h2>
+          <p class="mt-3 text-sm leading-relaxed text-ash sm:text-base">
+            We’re transparent: Spring 2027 is The 5K Line’s very first departure. No fake 5-star reviews, no outsourced ops—just the founding team walking every meter with you, backed by individual high-altitude credentials and a live video intro before you pay anything.
+          </p>
+        </div>
+        <button type="button" data-open-call
+                class="inline-flex items-center gap-2 rounded-xl border-2 border-carbon bg-white px-4 py-3 font-mono text-xs font-extrabold uppercase tracking-wider text-carbon hover:bg-volt transition-colors shadow-[3px_3px_0px_#0F1110] self-start lg:self-auto">
+          <i data-lucide="video" class="h-4 w-4 text-cobalt"></i>
+          <span>Meet Us on a 15-Min Call First</span>
+        </button>
+      </div>
+
+      <!-- 3 Crew Role Cards (Ready for Real Names / Certs / Links) -->
+      <div class="mt-10 grid gap-5 md:grid-cols-3">
+        <div class="rounded-2xl border-2 border-carbon bg-white p-6 shadow-[4px_4px_0px_#0F1110] flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between">
+              <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-carbon text-volt">
+                <i data-lucide="compass" class="h-6 w-6"></i>
+              </div>
+              <span class="rounded bg-cobalt/10 px-2.5 py-1 font-mono text-[10px] font-extrabold uppercase text-cobalt">LEAD 01</span>
+            </div>
+            <h3 class="mt-4 font-display text-xl font-extrabold text-carbon">Certified Indian Trek Leader</h3>
+            <p class="mt-2 text-xs leading-relaxed text-ash">
+              Leads daily trail pacing, morning &amp; evening SpO2 pulse oximeter checks, AMS decision protocols, and 1-on-1 India–Nepal flight/border prep.
+            </p>
+          </div>
+          <div class="mt-5 border-t border-carbon/10 pt-3 font-mono text-[11px] text-ash">
+            Credentials &amp; bio shared live during your 15-min intro call.
+          </div>
+        </div>
+
+        <div class="rounded-2xl border-2 border-carbon bg-white p-6 shadow-[4px_4px_0px_#0F1110] flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between">
+              <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-carbon text-volt">
+                <i data-lucide="mountain" class="h-6 w-6"></i>
+              </div>
+              <span class="rounded bg-cobalt/10 px-2.5 py-1 font-mono text-[10px] font-extrabold uppercase text-cobalt">LEAD 02</span>
+            </div>
+            <h3 class="mt-4 font-display text-xl font-extrabold text-carbon">Licensed Nepali Sherpa Guide</h3>
+            <p class="mt-2 text-xs leading-relaxed text-ash">
+              Government-Authorized Nepal trekking guide handling Khumbu valley navigation, high-camp teahouse allocation, Lukla logistics, and emergency coordination.
+            </p>
+          </div>
+          <div class="mt-5 border-t border-carbon/10 pt-3 font-mono text-[11px] text-ash">
+            Government-licensed &amp; insured local Khumbu crew.
+          </div>
+        </div>
+
+        <div class="rounded-2xl border-2 border-carbon bg-white p-6 shadow-[4px_4px_0px_#0F1110] flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between">
+              <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-volt text-carbon border border-carbon">
+                <i data-lucide="aperture" class="h-6 w-6"></i>
+              </div>
+              <span class="rounded bg-volt px-2.5 py-1 font-mono text-[10px] font-extrabold uppercase text-carbon">MEDIA CREW</span>
+            </div>
+            <h3 class="mt-4 font-display text-xl font-extrabold text-carbon">Dedicated Trail Photographer</h3>
+            <p class="mt-2 text-xs leading-relaxed text-ash">
+              Full-time outdoor visual storyteller accompanying Days 01–14. Captures authentic trail portraits and uncompressed 4K clips—100% free via Google Drive.
+            </p>
+          </div>
+          <div class="mt-5 border-t border-carbon/10 pt-3 font-mono text-[11px] text-ash">
+            Ask on WhatsApp for sample outdoor portfolio reels.
+          </div>
+        </div>
+      </div>
+
+      <!-- Founding Batch Transparency Guarantee -->
+      <div class="mt-6 rounded-2xl border-2 border-carbon bg-carbon p-5 sm:p-6 text-chalk flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <div class="flex items-start gap-3.5">
+          <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-volt text-carbon">
+            <i data-lucide="shield-alert" class="h-5 w-5"></i>
+          </div>
+          <div>
+            <div class="font-mono text-xs font-extrabold uppercase tracking-wider text-volt">FOUNDING BATCH 01 TRANSPARENCY PROMISE</div>
+            <p class="mt-1 text-xs leading-relaxed text-chalk/80 sm:text-sm">
+              Zero cold-payment pressure: book a free 15-minute video call with your Trek Leader to verify route logistics, credentials, and minimum-batch terms before transferring your ₹20,000 Tranche 1 token.
+            </p>
+          </div>
+        </div>
+        <button type="button" data-open-call
+                class="shrink-0 rounded-xl bg-volt px-4 py-2.5 font-mono text-xs font-extrabold uppercase text-carbon hover:bg-voltdark transition-colors">
+          Schedule Call ↗
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 03: CARBON GRID ELEVATION PROFILE & 14-DAY ROUTE ================= -->
+  <section id="itinerary" class="carbon-grid text-chalk py-16 lg:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <div class="font-mono text-xs font-bold uppercase tracking-widest text-volt">[03] 14 DAYS // KATHMANDU TO KATHMANDU</div>
+          <h2 class="mt-2 font-display text-3xl font-extrabold tracking-tight text-chalk sm:text-5xl">Elevation Profile &amp; Route Log</h2>
+          <p class="mt-2 max-w-2xl text-sm text-chalk/70">
+            Tap any point on the altitude telemetry graph or day strip to inspect daily distance, camp height, and acclimatization loops.
+          </p>
+        </div>
+
+        <div class="inline-flex rounded-lg border border-white/20 bg-carboncard p-1 self-start sm:self-auto" role="tablist" aria-label="Itinerary view mode">
+          <button type="button" id="mode-explorer-btn" data-itinerary-mode="explorer"
+                  class="rounded-md bg-volt px-3.5 py-2 font-mono text-[11px] font-extrabold uppercase text-carbon transition-colors">
+            Day Explorer
+          </button>
+          <button type="button" id="mode-table-btn" data-itinerary-mode="table"
+                  class="rounded-md px-3.5 py-2 font-mono text-[11px] font-semibold uppercase text-chalk/70 hover:text-chalk transition-colors">
+            Full 14D Table
+          </button>
+        </div>
+      </div>
+
+      <!-- Interactive Elevation Chart -->
+      <div class="mt-8 rounded-2xl border border-white/15 bg-carboncard/90 p-4 sm:p-6">
+        <div class="mb-4 flex flex-wrap items-center justify-between gap-3">
+          <div class="flex flex-wrap items-center gap-4 font-mono text-[11px]">
+            <span class="inline-flex items-center gap-1.5 text-chalk">
+              <span class="h-2.5 w-2.5 rounded-sm bg-volt"></span> PEAK ALTITUDE (M)
+            </span>
+            <span class="inline-flex items-center gap-1.5 text-chalk/80">
+              <span class="h-2.5 w-2.5 rounded-sm bg-[#60A5FA]"></span> SLEEP CAMP (M)
+            </span>
+            <span class="inline-flex items-center gap-1.5 text-[#FF856B]">
+              <span class="h-0.5 w-4 border-t border-dashed border-signal"></span> 5,000M THRESHOLD
+            </span>
+          </div>
+          <span class="font-mono text-[11px] text-chalk/55">CLICK ANY POINT TO JUMP</span>
+        </div>
+        <div class="relative h-72 w-full">
+          <canvas id="elevationChart"></canvas>
+        </div>
+      </div>
+
+      <!-- Mode 1: Day Explorer -->
+      <div id="itinerary-explorer-view" class="mt-6">
+        <div id="day-pills" class="flex gap-2 overflow-x-auto pb-2 no-scrollbar" role="tablist" aria-label="Select itinerary day"></div>
+        <div id="day-detail-card" class="mt-4 rounded-2xl border border-white/15 bg-carboncard p-6 sm:p-8"></div>
+      </div>
+
+      <!-- Mode 2: Full Table -->
+      <div id="itinerary-table-view" class="mt-6 hidden overflow-hidden rounded-2xl border border-white/15 bg-carboncard">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-sm">
+            <thead>
+              <tr class="border-b border-white/15 bg-carbon font-mono text-[11px] uppercase tracking-wider text-chalk/60">
+                <th class="px-4 py-3.5 font-bold">Day</th>
+                <th class="px-4 py-3.5 font-bold">Route</th>
+                <th class="px-4 py-3.5 font-bold">Distance</th>
+                <th class="px-4 py-3.5 font-bold">Elevation</th>
+                <th class="px-4 py-3.5 font-bold">Duration</th>
+              </tr>
+            </thead>
+            <tbody id="itinerary-table-body" class="divide-y divide-white/10 text-sm"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 04: ROUTE PREVIEW FRAMES (VIEWFINDER GALLERY) ================= -->
+  <section id="gallery" class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-22">
+    <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+      <div>
+        <div class="font-mono text-xs font-bold uppercase tracking-widest text-cobalt">[04] ROUTE PREVIEW // 4K RAW INCLUDED</div>
+        <h2 class="mt-2 font-display text-3xl font-extrabold tracking-tight text-carbon sm:text-5xl">Landmarks Along the 5K Line</h2>
+      </div>
+      <p class="max-w-md text-sm text-ash">
+        Preview of the four signature Khumbu milestones our dedicated outdoor photographer will document with your Founding Batch 01 crew in raw stills &amp; 4K.
+      </p>
+    </div>
+
+    <div id="gallery-grid" class="mt-8 grid gap-6 sm:grid-cols-2"></div>
+  </section>
+
+  <!-- ================= 05: TARIFF & 3-STAGE LOADOUT CALCULATOR ================= -->
+  <section id="pricing" class="border-y-2 border-carbon bg-concrete py-16 lg:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <div class="font-mono text-xs font-bold uppercase tracking-widest text-cobalt">[05] TRANSPARENT TARIFF // ZERO HIDDEN FEES</div>
+        <h2 class="mt-2 font-display text-3xl font-extrabold tracking-tight text-carbon sm:text-5xl">Build Your Loadout &amp; Split Plan</h2>
+        <p class="mt-2 text-sm text-ash">
+          Toggle porter, reel pack, or solo room upgrades below to compute your live KTM-to-KTM total and 3-stage installment schedule.
+        </p>
+      </div>
+
+      <div class="mt-8 grid gap-6 lg:grid-cols-12">
+        <!-- Left: Base + Add-ons -->
+        <div class="space-y-4 lg:col-span-7">
+          <div class="rounded-2xl border-2 border-carbon bg-white p-5 sm:p-6 shadow-[4px_4px_0px_#0F1110]">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <span class="rounded bg-volt px-2 py-0.5 font-mono text-[10px] font-extrabold uppercase tracking-wider text-carbon">FOUNDING BATCH 01 • SPRING 2027</span>
+                <h3 class="mt-2 font-display text-xl font-extrabold text-carbon">Everest Base Camp &amp; Kala Patthar (14D / 13N)</h3>
+                <p class="mt-1.5 text-xs leading-relaxed text-ash">Lukla round-trip flights, 2N Thamel 3-star hotel, 11N mountain teahouses, all 12 days of trail meals, permits, Indian Leader + Sherpa Guide &amp; free 4K photographer.</p>
+              </div>
+              <div class="text-right">
+                <div class="font-mono text-2xl font-extrabold text-carbon tabular-nums">₹1,03,000</div>
+                <div class="font-mono text-[11px] text-ash">PER TREKKER</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="font-mono text-xs font-extrabold uppercase tracking-wider text-carbon pt-2">OPTIONAL ADD-ONS (CLICK TO TOGGLE)</div>
+
+          <div class="grid gap-3.5 sm:grid-cols-2">
+            <button type="button" id="addon-twin-porter" data-addon="twinPorter"
+                    class="addon-card text-left rounded-2xl border-2 border-carbon/20 bg-white p-4 transition-all hover:border-carbon">
+              <div class="flex items-start justify-between gap-2">
+                <span class="font-display text-base font-extrabold text-carbon">Twin-Sharing Porter</span>
+                <span class="font-mono text-xs font-extrabold text-cobalt tabular-nums">+ ₹4,500</span>
+              </div>
+              <p class="mt-1.5 text-xs leading-relaxed text-ash">1 porter shared by 2 trekkers. Strict max 8 kg duffel per person. Confirm 30+ days prior.</p>
+              <div class="mt-3 font-mono text-[11px] font-bold uppercase text-ash addon-status">+ Add to loadout</div>
+            </button>
+
+            <button type="button" id="addon-solo-porter" data-addon="soloPorter"
+                    class="addon-card text-left rounded-2xl border-2 border-carbon/20 bg-white p-4 transition-all hover:border-carbon">
+              <div class="flex items-start justify-between gap-2">
+                <span class="font-display text-base font-extrabold text-carbon">Solo Dedicated Porter</span>
+                <span class="font-mono text-xs font-extrabold text-cobalt tabular-nums">+ ₹8,500</span>
+              </div>
+              <p class="mt-1.5 text-xs leading-relaxed text-ash">1 dedicated porter exclusively for 1 trekker. Strict max 16 kg duffel. Confirm 30+ days prior.</p>
+              <div class="mt-3 font-mono text-[11px] font-bold uppercase text-ash addon-status">+ Add to loadout</div>
+            </button>
+
+            <button type="button" id="addon-reel-pack" data-addon="reelPack"
+                    class="addon-card text-left rounded-2xl border-2 border-carbon/20 bg-white p-4 transition-all hover:border-carbon">
+              <div class="flex items-start justify-between gap-2">
+                <span class="font-display text-base font-extrabold text-carbon">Private Edited Reel Pack</span>
+                <span class="font-mono text-xs font-extrabold text-cobalt tabular-nums">+ ₹2,000</span>
+              </div>
+              <p class="mt-1.5 text-xs leading-relaxed text-ash">2 custom-edited, color-graded vertical 4K reels (15–30s each), delivered within 10 days post-trek.</p>
+              <div class="mt-3 font-mono text-[11px] font-bold uppercase text-ash addon-status">+ Add to loadout</div>
+            </button>
+
+            <button type="button" id="addon-solo-room" data-addon="soloRoom"
+                    class="addon-card text-left rounded-2xl border-2 border-carbon/20 bg-white p-4 transition-all hover:border-carbon">
+              <div class="flex items-start justify-between gap-2">
+                <span class="font-display text-base font-extrabold text-carbon">Kathmandu Solo Room</span>
+                <span class="font-mono text-xs font-extrabold text-cobalt tabular-nums">+ ₹2,000</span>
+              </div>
+              <p class="mt-1.5 text-xs leading-relaxed text-ash">Upgrade your 2 nights at our 3-star Thamel hotel in Kathmandu from twin-sharing to a private solo room.</p>
+              <div class="mt-3 font-mono text-[11px] font-bold uppercase text-ash addon-status">+ Add to loadout</div>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right: Live Summary -->
+        <div class="lg:col-span-5">
+          <div class="sticky top-24 rounded-2xl border-2 border-carbon bg-carbon p-6 text-chalk shadow-[6px_6px_0px_#C8FF2E]">
+            <div class="flex items-center justify-between border-b border-white/15 pb-4">
+              <div>
+                <div class="font-mono text-[10px] uppercase tracking-widest text-chalk/60">CONFIGURED TOTAL</div>
+                <div id="calc-total" class="mt-1 font-mono text-3xl font-extrabold text-volt tabular-nums">₹1,03,000</div>
+              </div>
+              <button type="button" id="reset-addons-btn" class="font-mono text-[11px] font-bold uppercase text-chalk/65 hover:text-volt transition-colors">
+                Reset
+              </button>
+            </div>
+
+            <div id="calc-breakdown" class="mt-4 space-y-2 text-xs text-chalk/75 border-b border-white/15 pb-4"></div>
+
+            <div class="mt-4">
+              <div class="font-mono text-[11px] font-extrabold uppercase tracking-wider text-volt">3-STAGE PAYMENT SPLIT</div>
+              <div class="mt-3 space-y-2.5">
+                <div class="flex items-center justify-between rounded-xl bg-carboncard px-3.5 py-2.5 border border-white/10">
+                  <div>
+                    <div class="text-xs font-bold text-chalk">Tranche 1 • At Registration</div>
+                    <div class="text-[11px] text-chalk/60">Seat Token (6–10 batch lock)</div>
+                  </div>
+                  <div class="font-mono text-sm font-bold text-chalk tabular-nums">₹20,000</div>
+                </div>
+                <div class="flex items-center justify-between rounded-xl bg-carboncard px-3.5 py-2.5 border border-white/10">
+                  <div>
+                    <div class="text-xs font-bold text-chalk">Tranche 2 • 45 Days Prior</div>
+                    <div class="text-[11px] text-chalk/60">Lukla flights, permits &amp; hotels</div>
+                  </div>
+                  <div class="font-mono text-sm font-bold text-chalk tabular-nums">₹50,000</div>
+                </div>
+                <div class="flex items-center justify-between rounded-xl bg-carboncard px-3.5 py-2.5 border border-volt/50">
+                  <div>
+                    <div class="text-xs font-bold text-chalk">Tranche 3 • 30 Days Prior</div>
+                    <div class="text-[11px] text-chalk/60">Final balance + selected add-ons</div>
+                  </div>
+                  <div id="calc-tranche3" class="font-mono text-sm font-extrabold text-volt tabular-nums">₹33,000</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-5 rounded-xl border border-white/15 bg-carboncard/70 p-3 text-xs text-chalk/75 flex items-start gap-2.5">
+              <i data-lucide="lock" class="h-4 w-4 text-volt shrink-0 mt-0.5"></i>
+              <span>Verified Bank Transfer &amp; UPI details are shared directly by the Trek Leader via WhatsApp/Email after seat registration or your intro call.</span>
+            </div>
+
+            <p class="mt-4 font-mono text-[11px] leading-relaxed text-chalk/80">
+              Have doubts or questions?
+              <a href="https://wa.me/9779717012816?text=Hi%20The%205K%20Line!%20I%20have%20a%20few%20questions%20before%20booking%20Founding%20Batch%2001%20(27%20April%202027)."
+                 target="_blank" rel="noopener noreferrer"
+                 class="text-volt underline underline-offset-4 hover:text-voltdark">
+                Confirm via WhatsApp call or text
+              </a>
+              before booking.
+            </p>
+
+            <a href="https://tally.so/r/GezJrz"
+               target="_blank" rel="noopener noreferrer"
+               class="mt-3 w-full inline-flex items-center justify-center gap-2 rounded-xl bg-volt px-5 py-3.5 font-mono text-xs font-extrabold uppercase tracking-wider text-carbon hover:bg-voltdark transition-colors">
+              <span>Lock Spot With This Loadout</span>
+              <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
+            </a>
+
+            <a href="./EBC.pdf"
+               download="The-5K-Line-EBC-2027-Dossier.pdf"
+               class="mt-2.5 w-full inline-flex items-center justify-center gap-2 rounded-xl border border-white/25 bg-carboncard px-5 py-3 font-mono text-xs font-bold uppercase tracking-wider text-chalk hover:border-volt hover:text-volt transition-colors">
+              <i data-lucide="file-down" class="h-4 w-4 text-volt"></i>
+              <span>Download Full Dossier (PDF)</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 06: SAFETY, INCLUSIONS, READINESS & TERMS ================= -->
+  <section id="prep" class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-22">
+    <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+      <div>
+        <div class="font-mono text-xs font-bold uppercase tracking-widest text-cobalt">[06] CLINICAL SAFETY &amp; CLARITY</div>
+        <h2 class="mt-2 font-display text-3xl font-extrabold tracking-tight text-carbon sm:text-5xl">Safety Protocol, Prep &amp; Rules</h2>
+      </div>
+      <div class="inline-flex flex-wrap gap-1 rounded-xl border-2 border-carbon bg-white p-1" role="tablist" aria-label="Preparation tabs">
+        <button type="button" data-prep-tab="inclusions" class="prep-tab-btn rounded-lg bg-carbon px-3.5 py-2 font-mono text-[11px] font-bold uppercase text-volt">
+          Included / Excluded
+        </button>
+        <button type="button" data-prep-tab="safety" class="prep-tab-btn rounded-lg px-3.5 py-2 font-mono text-[11px] font-bold uppercase text-ash hover:text-carbon">
+          AMS &amp; Safety
+        </button>
+        <button type="button" data-prep-tab="checklist" class="prep-tab-btn rounded-lg px-3.5 py-2 font-mono text-[11px] font-bold uppercase text-ash hover:text-carbon">
+          Readiness Check
+        </button>
+        <button type="button" data-prep-tab="terms" class="prep-tab-btn rounded-lg px-3.5 py-2 font-mono text-[11px] font-bold uppercase text-ash hover:text-carbon">
+          Terms
+        </button>
+      </div>
+    </div>
+
+    <!-- Tab 1: Inclusions & Exclusions -->
+    <div id="prep-panel-inclusions" class="mt-8 grid gap-6 lg:grid-cols-2">
+      <div class="rounded-2xl border-2 border-carbon bg-white p-6 shadow-[4px_4px_0px_#0F1110]">
+        <div class="flex items-center gap-2 text-cobalt">
+          <i data-lucide="check-circle-2" class="h-5 w-5"></i>
+          <h3 class="font-display text-xl font-extrabold text-carbon">What’s Included (12)</h3>
+        </div>
+        <ul class="mt-4 space-y-2.5 text-sm text-carbon/90">
+          <li class="flex gap-2.5"><span class="font-mono font-bold text-cobalt">+</span><span>Kathmandu airport pickup and drop-off transfers.</span></li>
+          <li class="flex gap-2.5"><span class="font-mono font-bold text-cobalt">+</span><span>2 Nights accommodation in a 3-star Thamel hotel on B&amp;B (twin-sharing).</span></li>
+          <li class="flex gap-2.5"><span class="font-mono font-bold text-cobalt">+</span><span>Round-trip Lukla domestic flights (including Ramechhap road transfers if rerouted).</span></li>
+          <li class="flex gap-2.5"><span class="font-mono font-bold text-cobalt">+</span><span>11 Nights authentic mountain teahouse accommodation on the trail (twin-sharing).</span></li>
+          <li class="flex gap-2.5"><span class="font-mono font-bold text-cobalt">+</span><span>All 12 days of trail meals (Breakfast, Lunch &amp; Dinner) on the trek.</span></li>
+          <li class="flex gap-2.5"><span class="font-mono font-bold text-cobalt">+</span><span>Sagarmatha National Park Entry Permit &amp; Khumbu Pasang Lhamu Rural Municipality Permit.</span></li>
+          <li class="flex gap-2.5"><span class="font-mono font-bold text-cobalt">+</span><span>Experienced certified Indian Trek Leader with daily SpO2 pulse oximeter &amp; altitude telemetry.</span></li>
+          <li class="flex gap-2.5"><span class="font-mono font-bold text-cobalt">+</span><span>Licensed, Government-Authorized Nepali Sherpa Guide.</span></li>
+          <li class="flex gap-2.5"><span class="font-mono font-bold text-cobalt">+</span><span>Dedicated full-time Outdoor Professional Photographer accompanying Days 01–14.</span></li>
+          <li class="flex gap-2.5"><span class="font-mono font-bold text-cobalt">+</span><span>100% complimentary Google Drive access to all high-res raw trail photos &amp; uncompressed 4K video clips.</span></li>
+          <li class="flex gap-2.5"><span class="font-mono font-bold text-cobalt">+</span><span>Comprehensive high-altitude first-aid kit &amp; emergency oxygen support protocol.</span></li>
+          <li class="flex gap-2.5"><span class="font-mono font-bold text-cobalt">+</span><span>All applicable local government taxes, permit handling fees, and crew insurance.</span></li>
+        </ul>
+      </div>
+
+      <div class="rounded-2xl border-2 border-carbon/20 bg-white p-6">
+        <div class="flex items-center gap-2 text-signal">
+          <i data-lucide="x-circle" class="h-5 w-5"></i>
+          <h3 class="font-display text-xl font-extrabold text-carbon">What’s Excluded (8)</h3>
+        </div>
+        <ul class="mt-4 space-y-2.5 text-sm text-ash">
+          <li class="flex gap-2.5"><span class="font-mono font-bold text-signal">-</span><span>International flights to/from Kathmandu and Nepal entry visa (Indian citizens do not require a visa; valid Passport or Voter ID required).</span></li>
+          <li class="flex gap-2.5"><span class="font-mono font-bold text-signal">-</span><span>Lunches and dinners in Kathmandu.</span></li>
+          <li class="flex gap-2.5"><span class="font-mono font-bold text-signal">-</span><span>Optional add-ons (porter services, private edited reel pack, solo Kathmandu room upgrade).</span></li>
+          <li class="flex gap-2.5"><span class="font-mono font-bold text-signal">-</span><span>Mandatory high-altitude travel &amp; 6,000 m helicopter evacuation insurance.</span></li>
+          <li class="flex gap-2.5"><span class="font-mono font-bold text-signal">-</span><span>Bottled mineral water, boiled drinking water, soft drinks, energy drinks, and alcohol on the trail.</span></li>
+          <li class="flex gap-2.5"><span class="font-mono font-bold text-signal">-</span><span>Hot showers, device battery charging, and Wi-Fi at teahouses (~NPR 1,500–2,500/day out-of-pocket).</span></li>
+          <li class="flex gap-2.5"><span class="font-mono font-bold text-signal">-</span><span>Crew gratuities / tips for Sherpa guide &amp; porters (~INR 3,000–4,000 recommended per trekker).</span></li>
+          <li class="flex gap-2.5"><span class="font-mono font-bold text-signal">-</span><span>Extra hotel nights, meals, or helicopter charter expenses caused by Lukla weather delays or unforeseen natural events.</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Tab 2: AMS & High-Altitude Safety Protocol -->
+    <div id="prep-panel-safety" class="mt-8 hidden grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="rounded-2xl border-2 border-carbon bg-white p-5 shadow-[4px_4px_0px_#0F1110]">
+        <div class="font-mono text-xs font-extrabold text-cobalt">STEP 01 // TELEMETRY</div>
+        <h3 class="mt-2 font-display text-lg font-extrabold text-carbon">Daily SpO2 &amp; HR Logs</h3>
+        <p class="mt-2 text-xs leading-relaxed text-ash">
+          Your Certified Indian Trek Leader logs pulse-oximeter SpO2 and resting heart rate daily above Namche to spot early Acute Mountain Sickness trends before they escalate.
+        </p>
+      </div>
+      <div class="rounded-2xl border-2 border-carbon bg-white p-5 shadow-[4px_4px_0px_#0F1110]">
+        <div class="font-mono text-xs font-extrabold text-cobalt">STEP 02 // ACCLIMATIZATION</div>
+        <h3 class="mt-2 font-display text-lg font-extrabold text-carbon">2 Active Rotations</h3>
+        <p class="mt-2 text-xs leading-relaxed text-ash">
+          Dedicated “climb high, sleep low” days at Namche (Everest View Hotel 3,880 m) and Dingboche (Nangkartshang Hill ~5,050 m) before sleeping above 4,900 m.
+        </p>
+      </div>
+      <div class="rounded-2xl border-2 border-carbon bg-white p-5 shadow-[4px_4px_0px_#0F1110]">
+        <div class="font-mono text-xs font-extrabold text-signal">STEP 03 // FIRST AID &amp; O2</div>
+        <h3 class="mt-2 font-display text-lg font-extrabold text-carbon">Oxygen &amp; Descent Authority</h3>
+        <p class="mt-2 text-xs leading-relaxed text-ash">
+          High-altitude first-aid kit and emergency oxygen support protocol carried on trail. Leader and Sherpa hold absolute authority on mandatory descent for AMS/HAPE/HACE.
+        </p>
+      </div>
+      <div class="rounded-2xl border-2 border-carbon bg-volt p-5 shadow-[4px_4px_0px_#0F1110]">
+        <div class="font-mono text-xs font-extrabold text-carbon">STEP 04 // EVACUATION</div>
+        <h3 class="mt-2 font-display text-lg font-extrabold text-carbon">6,000 m Heli Rescue</h3>
+        <p class="mt-2 text-xs leading-relaxed text-carbon/80">
+          Every trekker’s 6,000 m helicopter evacuation insurance policy is verified 15 days prior so emergency airlift from Pheriche, Lobuche, or Gorakshep is seamless if ever needed.
+        </p>
+      </div>
+    </div>
+
+    <!-- Tab 3: Interactive Readiness Checklist -->
+    <div id="prep-panel-checklist" class="mt-8 hidden rounded-2xl border-2 border-carbon bg-white p-6 sm:p-8 shadow-[4px_4px_0px_#0F1110]">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b border-carbon/15 pb-5">
+        <div>
+          <h3 class="font-display text-xl font-extrabold text-carbon">Pre-Trek Readiness Check</h3>
+          <p class="mt-1 text-xs text-ash">Tick off the four mandatory pillars before landing in Kathmandu on 27 April 2027.</p>
+        </div>
+        <div class="flex items-center gap-3">
+          <div class="w-36 h-3 rounded-full bg-concrete border border-carbon/20 overflow-hidden">
+            <div id="readiness-bar" class="h-full bg-volt transition-all duration-300" style="width: 0%"></div>
+          </div>
+          <span id="readiness-pct" class="font-mono text-xs font-extrabold text-carbon tabular-nums">0 / 4 READY</span>
+        </div>
+      </div>
+      <div id="readiness-list" class="mt-5 grid gap-4 sm:grid-cols-2"></div>
+    </div>
+
+    <!-- Tab 4: Terms -->
+    <div id="prep-panel-terms" class="mt-8 hidden grid gap-5 md:grid-cols-2">
+      <div class="rounded-2xl border-2 border-carbon/20 bg-white p-6">
+        <h3 class="font-display text-lg font-extrabold text-carbon">01. Cancellation &amp; Refund Policy</h3>
+        <ul class="mt-3 space-y-2 text-sm text-ash">
+          <li><strong class="text-carbon">40+ days prior:</strong> Full refund minus INR 15,000 non-refundable admin &amp; flight booking fee.</li>
+          <li><strong class="text-carbon">30–40 days prior:</strong> 50% refund of the total trek tariff.</li>
+          <li><strong class="text-carbon">Under 30 days prior:</strong> Strictly non-refundable.</li>
+        </ul>
+      </div>
+      <div class="rounded-2xl border-2 border-carbon/20 bg-white p-6">
+        <h3 class="font-display text-lg font-extrabold text-carbon">02. Lukla / Ramechhap Weather Delay Policy</h3>
+        <p class="mt-3 text-sm leading-relaxed text-ash">
+          Mountain flights into and out of Lukla are strictly weather-dependent and may be rerouted via Ramechhap (Manthali) or delayed due to cloud cover or wind. Any additional hotel nights, meals, or optional helicopter upgrades resulting from weather delays are borne by the trekker.
+        </p>
+      </div>
+      <div class="rounded-2xl border-2 border-carbon/20 bg-white p-6">
+        <h3 class="font-display text-lg font-extrabold text-carbon">03. Trek Leader &amp; Sherpa Safety Authority</h3>
+        <p class="mt-3 text-sm leading-relaxed text-ash">
+          The certified Indian Trek Leader and licensed Nepali Sherpa Guide hold absolute authority on trail safety, daily pacing, and mandatory descent protocols in the event of Acute Mountain Sickness (AMS), HAPE, or HACE symptoms. All trekkers agree to follow safety directives without exception.
+        </p>
+      </div>
+      <div class="rounded-2xl border-2 border-carbon/20 bg-white p-6">
+        <h3 class="font-display text-lg font-extrabold text-carbon">04. Baggage Weight Rules</h3>
+        <p class="mt-3 text-sm leading-relaxed text-ash">
+          Strict adherence to the Lukla airline 15 kg total baggage allowance (10 kg check-in duffel + 5 kg cabin daypack) and porter weight caps (8 kg per person for twin-sharing / 16 kg for solo dedicated porter).
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 07: INDIA-SPECIFIC EBC FAQ ACCORDION ================= -->
+  <section id="faq" class="border-t-2 border-carbon bg-concrete py-16 lg:py-22">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+      <div class="text-center">
+        <div class="font-mono text-xs font-bold uppercase tracking-widest text-cobalt">[07] PRACTICAL ANSWERS FOR INDIAN TREKKERS</div>
+        <h2 class="mt-2 font-display text-3xl font-extrabold tracking-tight text-carbon sm:text-5xl">Frequently Asked Questions</h2>
+      </div>
+      <div id="faq-list" class="mt-10 space-y-3"></div>
+    </div>
+  </section>
+
+  <!-- ================= 08: CARBON CONCIERGE & FOOTER ================= -->
+  <section id="contact" class="carbon-grid text-chalk py-16">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="rounded-3xl border border-white/15 bg-carboncard p-6 sm:p-10">
+        <div class="max-w-2xl">
+          <div class="font-mono text-xs font-bold uppercase tracking-widest text-volt">[08] DIRECT LINE // NO BOTS</div>
+          <h2 class="mt-2 font-display text-3xl font-extrabold text-chalk sm:text-4xl">DM the Founding Trek Team</h2>
+          <p class="mt-2 text-sm leading-relaxed text-chalk/75">
+            1-on-1 pre-trek help for flights, India–Nepal overland border transit (<strong class="font-semibold text-chalk">Gorakhpur / Raxaul / Panitanki</strong> routes), gear list checks, and 6,000 m helicopter evacuation insurance review.
+          </p>
+        </div>
+
+        <div class="mt-8 grid gap-4 sm:grid-cols-3">
+          <a href="https://wa.me/9779717012816?text=Hi%20The%205K%20Line!%20I%20am%20interested%20in%20Founding%20Batch%2001%20Everest%20Base%20Camp%20Trek%20(27%20April%202027)%20and%20would%20like%20to%20know%20more."
+             target="_blank" rel="noopener noreferrer"
+             class="group rounded-2xl border border-volt/40 bg-carbon p-5 hover:border-volt transition-colors">
+            <div class="font-mono text-[10px] font-bold uppercase tracking-widest text-volt">FASTEST REPLY</div>
+            <div class="mt-1.5 font-display text-lg font-extrabold text-chalk">WhatsApp Chat</div>
+            <div class="mt-1 font-mono text-xs text-chalk/75 tabular-nums">+977 9717012816</div>
+            <div class="mt-3 inline-flex items-center gap-1 font-mono text-[11px] font-bold uppercase text-volt group-hover:translate-x-0.5 transition-transform">
+              <span>Start chat</span><i data-lucide="arrow-up-right" class="h-3.5 w-3.5"></i>
+            </div>
+          </a>
+
+          <a href="mailto:thefivekline@gmail.com"
+             class="group rounded-2xl border border-white/15 bg-carbon p-5 hover:border-volt transition-colors">
+            <div class="font-mono text-[10px] font-bold uppercase tracking-widest text-chalk/60">EMAIL CONCIERGE</div>
+            <div class="mt-1.5 font-display text-lg font-extrabold text-chalk">Email Us</div>
+            <div class="mt-1 font-mono text-xs text-chalk/75 break-all">thefivekline@gmail.com</div>
+            <div class="mt-3 inline-flex items-center gap-1 font-mono text-[11px] font-bold uppercase text-chalk group-hover:text-volt transition-colors">
+              <span>Send mail</span><i data-lucide="arrow-up-right" class="h-3.5 w-3.5"></i>
+            </div>
+          </a>
+
+          <a href="https://instagram.com/the5kline" target="_blank" rel="noopener noreferrer"
+             class="group rounded-2xl border border-white/15 bg-carbon p-5 hover:border-volt transition-colors">
+            <div class="font-mono text-[10px] font-bold uppercase tracking-widest text-[#60A5FA]">INSTAGRAM</div>
+            <div class="mt-1.5 font-display text-lg font-extrabold text-chalk">@the5kline</div>
+            <div class="mt-1 text-xs text-chalk/75">Trail reels &amp; Khumbu drops</div>
+            <div class="mt-3 inline-flex items-center gap-1 font-mono text-[11px] font-bold uppercase text-[#60A5FA] group-hover:text-volt transition-colors">
+              <span>View stories</span><i data-lucide="arrow-up-right" class="h-3.5 w-3.5"></i>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <footer class="mt-10 flex flex-col items-center justify-between gap-4 border-t border-white/15 pt-8 font-mono text-[11px] text-chalk/60 sm:flex-row">
+        <div>© 2027 THE 5K LINE // FOUNDING BATCH 01 • ABOVE 5,000 METERS</div>
+        <div class="flex flex-wrap items-center gap-5 uppercase">
+          <a href="#difference" class="hover:text-volt">Why Us</a>
+          <a href="#crew" class="hover:text-volt">Crew</a>
+          <a href="#itinerary" class="hover:text-volt">Route</a>
+          <a href="#pricing" class="hover:text-volt">Tariff</a>
+          <a href="#faq" class="hover:text-volt">FAQ</a>
+        </div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- ================= LIGHTBOX MODAL ================= -->
+  <div id="lightbox-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-carbon/95 p-4 backdrop-blur-md" role="dialog" aria-modal="true" aria-label="Trail photograph viewer">
+    <button type="button" id="lightbox-close" aria-label="Close photo"
+            class="absolute right-4 top-4 rounded-lg border border-white/20 bg-carboncard p-2.5 text-chalk hover:border-volt hover:text-volt">
+      <i data-lucide="x" class="h-5 w-5"></i>
+    </button>
+    <div class="w-full max-w-4xl">
+      <div class="overflow-hidden rounded-2xl border-2 border-white/20 bg-carboncard">
+        <img id="lightbox-img" src="" alt="" class="max-h-[70vh] w-full object-cover" />
+        <div class="flex flex-wrap items-center justify-between gap-3 p-4 sm:p-5">
+          <div>
+            <span id="lightbox-alt" class="font-mono text-xs font-bold uppercase tracking-wider text-volt tabular-nums"></span>
+            <h3 id="lightbox-title" class="font-display text-xl font-extrabold text-chalk"></h3>
+            <p id="lightbox-caption" class="text-xs text-chalk/70"></p>
+          </div>
+          <div class="flex items-center gap-2">
+            <button type="button" id="lightbox-prev" class="rounded-lg border border-white/20 bg-carbon px-4 py-2 font-mono text-xs font-bold uppercase text-chalk hover:border-volt hover:text-volt">Prev</button>
+            <button type="button" id="lightbox-next" class="rounded-lg border border-white/20 bg-carbon px-4 py-2 font-mono text-xs font-bold uppercase text-chalk hover:border-volt hover:text-volt">Next</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= DUAL-MODE MODAL: LOCK SPOT OR 15-MIN INTRO CALL ================= -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center overflow-y-auto bg-carbon/85 p-4 backdrop-blur-md" role="dialog" aria-modal="true" aria-labelledby="booking-modal-title">
+    <div class="relative my-8 w-full max-w-xl rounded-2xl border-2 border-carbon bg-chalk p-6 sm:p-7 text-carbon shadow-[8px_8px_0px_#C8FF2E]">
+      <div class="flex items-start justify-between gap-4 border-b border-carbon/15 pb-4">
+        <div>
+          <span class="rounded bg-volt px-2 py-0.5 font-mono text-[10px] font-extrabold uppercase tracking-wider text-carbon">FOUNDING BATCH 01 • 27 APR 2027</span>
+          <h3 id="booking-modal-title" class="mt-2 font-display text-2xl font-extrabold text-carbon">Book 15-Min Leader Intro Call</h3>
+        </div>
+        <button type="button" id="booking-close" aria-label="Close modal"
+                class="rounded-lg border border-carbon/20 bg-white p-2 text-ash hover:text-carbon">
+          <i data-lucide="x" class="h-4 w-4"></i>
+        </button>
+      </div>
+
+      <!-- Mode Switcher inside Modal -->
+      <div class="mt-4 grid grid-cols-2 gap-1.5 rounded-xl border border-carbon/20 bg-white p-1">
+        <a href="https://tally.so/r/GezJrz" target="_blank" rel="noopener noreferrer"
+           class="rounded-lg py-2 text-center font-mono text-[11px] font-bold uppercase text-ash hover:text-carbon transition-colors">
+          Lock Spot (₹20K Token) ↗
+        </a>
+        <button type="button" id="modal-tab-call" data-modal-mode="call"
+                class="rounded-lg bg-carbon py-2 font-mono text-[11px] font-bold uppercase text-volt transition-colors">
+          15-Min Intro Call (Free)
+        </button>
+      </div>
+
+      <div id="modal-call-box" class="mt-4 rounded-xl border-2 border-cobalt/30 bg-cobalt/5 p-3.5 text-xs text-carbon">
+        <div class="font-mono font-bold uppercase text-cobalt">ZERO-PRESSURE LEADER VIBE CHECK</div>
+        <p class="mt-1 text-ash">Speak directly with our Indian Trek Leader for 15 minutes over WhatsApp Video or Google Meet to verify credentials, gear prep, and Batch 01 details before paying anything.</p>
+      </div>
+
+      <form id="booking-form" name="the5kline-registration" method="POST" data-netlify="true" class="mt-5 space-y-4">
+        <input type="hidden" name="form-name" value="the5kline-registration" />
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div>
+            <label for="bk-name" class="block font-mono text-[11px] font-bold uppercase text-carbon">Full Name *</label>
+            <input id="bk-name" name="name" type="text" required placeholder="e.g., Rohan Sharma"
+                   class="mt-1.5 w-full rounded-xl border border-carbon/25 bg-white px-3.5 py-2.5 text-sm text-carbon placeholder:text-ash/50 focus:border-cobalt focus:outline-none" />
+          </div>
+          <div>
+            <label for="bk-phone" class="block font-mono text-[11px] font-bold uppercase text-carbon">WhatsApp Number *</label>
+            <input id="bk-phone" name="phone" type="tel" required placeholder="+91 98XXXXXXXX"
+                   class="mt-1.5 w-full rounded-xl border border-carbon/25 bg-white px-3.5 py-2.5 text-sm text-carbon placeholder:text-ash/50 focus:border-cobalt focus:outline-none" />
+          </div>
+        </div>
+
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div>
+            <label for="bk-email" class="block font-mono text-[11px] font-bold uppercase text-carbon">Email Address *</label>
+            <input id="bk-email" name="email" type="email" required placeholder="you@example.com"
+                   class="mt-1.5 w-full rounded-xl border border-carbon/25 bg-white px-3.5 py-2.5 text-sm text-carbon placeholder:text-ash/50 focus:border-cobalt focus:outline-none" />
+          </div>
+          <div>
+            <label for="bk-exp" class="block font-mono text-[11px] font-bold uppercase text-carbon">Altitude Experience</label>
+            <select id="bk-exp" name="experience"
+                    class="mt-1.5 w-full rounded-xl border border-carbon/25 bg-white px-3.5 py-2.5 text-sm text-carbon focus:border-cobalt focus:outline-none">
+              <option value="First 5,000m trek (fit beginner)">First 5,000 m trek (fit beginner)</option>
+              <option value="Completed 3,500m–4,500m Himalayan treks">Completed 3,500 m–4,500 m Himalayan treks</option>
+              <option value="Experienced above 5,000m">Experienced above 5,000 m</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label for="bk-notes" class="block font-mono text-[11px] font-bold uppercase text-carbon">Questions / Preferred Call Time</label>
+          <textarea id="bk-notes" name="notes" rows="2" placeholder="Optional: Share preferred evening/weekend call slot, border transit route, or gear questions."
+                    class="mt-1.5 w-full rounded-xl border border-carbon/25 bg-white px-3.5 py-2.5 text-sm text-carbon placeholder:text-ash/50 focus:border-cobalt focus:outline-none"></textarea>
+        </div>
+
+        <button type="submit" id="booking-submit-btn"
+                class="w-full inline-flex items-center justify-center gap-2 rounded-xl border-2 border-carbon bg-volt px-5 py-3 font-mono text-xs font-extrabold uppercase tracking-wider text-carbon hover:bg-voltdark transition-colors shadow-[3px_3px_0px_#0F1110]">
+          <span id="booking-submit-label">Request 15-Min Video Call</span>
+          <i data-lucide="check" class="h-4 w-4"></i>
+        </button>
+      </form>
+
+      <!-- Confirmation State -->
+      <div id="booking-confirmation" class="mt-5 hidden space-y-4">
+        <div class="rounded-xl border-2 border-carbon bg-volt/25 p-4 text-sm text-carbon">
+          <div id="confirm-title" class="font-display text-base font-extrabold text-carbon">Intro Call Request Ready</div>
+          <p id="confirm-summary-text" class="mt-1.5 text-xs leading-relaxed text-carbon/85"></p>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <a id="confirm-wa-link" href="https://wa.me/9779717012816" target="_blank" rel="noopener noreferrer"
+             class="flex-1 inline-flex items-center justify-center gap-2 rounded-xl bg-carbon px-4 py-3 font-mono text-xs font-bold uppercase text-volt hover:bg-carboncard transition-colors">
+            <i data-lucide="message-circle" class="h-4 w-4"></i>
+            <span>Send on WhatsApp</span>
+          </a>
+          <button type="button" id="booking-edit-btn"
+                  class="rounded-xl border border-carbon/25 bg-white px-4 py-3 font-mono text-xs font-bold uppercase text-carbon hover:bg-concrete">
+            Edit
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const ITINERARY = [
+        {
+          day: 1,
+          title: 'Arrival in Kathmandu & Pre-Trek Briefing',
+          route: 'Arrival in Kathmandu',
+          distance: '—',
+          elevLabel: '1,345 m',
+          sleepM: 1345,
+          peakM: 1345,
+          duration: 'Arrival & Briefing',
+          badge: 'ARRIVAL',
+          briefing: 'Arrive at Tribhuvan International Airport (Kathmandu, 1,345 m) for your scheduled pickup and transfer to our 3-star hotel in Thamel. In the late afternoon, meet your certified Indian Trek Leader, licensed Nepali Sherpa Guide, and dedicated trail photographer for a thorough gear check, duffel weight verification, and complete trek briefing.'
+        },
+        {
+          day: 2,
+          title: 'Fly to Lukla (2,860 m) & Trek to Phakding (2,610 m)',
+          route: 'Kathmandu / Ramechhap → Lukla → Phakding',
+          distance: '~8 km',
+          elevLabel: '2,860 m → 2,610 m',
+          sleepM: 2610,
+          peakM: 2860,
+          duration: '3–4 hrs',
+          badge: 'TRAIL START',
+          briefing: 'Take an exhilarating early-morning mountain flight into Tenzing-Hillary Airport, Lukla (2,860 m). Peak Spring Note: Civil Aviation authorities routinely reroute Lukla flights via Ramechhap (Manthali Airport), involving a ~4–5 hour private road transfer from Kathmandu (included). Begin a gentle ~8 km descent along the Dudh Koshi River past mani walls, chortens, and prayer wheels to Phakding (2,610 m).'
+        },
+        {
+          day: 3,
+          title: 'Phakding to Namche Bazaar (3,440 m)',
+          route: 'Phakding → Namche Bazaar',
+          distance: '~11 km',
+          elevLabel: '2,610 m → 3,440 m',
+          sleepM: 3440,
+          peakM: 3440,
+          duration: '6–7 hrs',
+          badge: 'ASCENT',
+          briefing: 'Follow the glacial Dudh Koshi valley across iconic high suspension bridges, including the Hillary Suspension Bridge draped in prayer flags. Complete Sagarmatha National Park permit checks at Monjo before tackling the steady uphill climb through pine forests. Catch your first glimpse of Mt. Everest at Top Danda before arriving in the Sherpa amphitheater of Namche Bazaar (3,440 m).'
+        },
+        {
+          day: 4,
+          title: 'Acclimatization at Namche: Everest View Hotel (3,880 m) & Khumjung',
+          route: 'Namche → Everest View Hotel → Khumjung → Namche',
+          distance: '~6 km',
+          elevLabel: '3,440 m → 3,880 m → 3,440 m',
+          sleepM: 3440,
+          peakM: 3880,
+          duration: '4–5 hrs',
+          badge: 'ACCLIMATIZATION 01',
+          briefing: 'Execute our first active “climb high, sleep low” acclimatization rotation. Hike up to the panoramic terrace of Everest View Hotel (3,880 m) for sweeping vistas of Mt. Everest, Lhotse, Nuptse, and Ama Dablam. Continue to the traditional green-roofed Sherpa village of Khumjung and its historic monastery before descending back to Namche Bazaar for an evening SpO2 pulse oximeter & heart-rate check.'
+        },
+        {
+          day: 5,
+          title: 'Namche Bazaar to Tengboche Monastery (3,860 m)',
+          route: 'Namche Bazaar → Tengboche',
+          distance: '~10 km',
+          elevLabel: '3,440 m → 3,860 m',
+          sleepM: 3860,
+          peakM: 3860,
+          duration: '5–6 hrs',
+          badge: 'SCENIC CONTOUR',
+          briefing: 'Walk one of the most scenic contour trails in the Himalayas high above the Dudh Koshi gorge with Ama Dablam dominating the skyline. Descend to Phunki Tenga for a hot trail lunch, then make a steady 2-hour ascent through blooming spring rhododendron and birch forests to the spiritual ridge of Tengboche Monastery (3,860 m).'
+        },
+        {
+          day: 6,
+          title: 'Tengboche to Dingboche (4,410 m)',
+          route: 'Tengboche → Dingboche',
+          distance: '~11 km',
+          elevLabel: '3,860 m → 4,410 m',
+          sleepM: 4410,
+          peakM: 4410,
+          duration: '5–6 hrs',
+          badge: 'ABOVE TREELINE',
+          briefing: 'Descend gently through Debuche’s mossy forest, cross the steel bridge over the Imja Khola, and climb through Pangboche—the oldest permanent Sherpa settlement in the Khumbu. Pass above the tree line into crisp alpine scrubland and stone-walled barley fields to reach the sunlit valley of Dingboche (4,410 m).'
+        },
+        {
+          day: 7,
+          title: 'Acclimatization at Dingboche: Nangkartshang Hill (~5,050 m)',
+          route: 'Dingboche → Nangkartshang Hill / Chhukung → Dingboche',
+          distance: '~5–6 km',
+          elevLabel: '4,410 m → ~5,050 m → 4,410 m',
+          sleepM: 4410,
+          peakM: 5050,
+          duration: '4–5 hrs',
+          badge: 'ACCLIMATIZATION 02 • 5K+',
+          briefing: 'A vital second acclimatization rotation before sleeping in the 5,000-meter zone. Ascend the steep switchbacks of Nangkartshang Hill (~5,050 m) or explore Chhukung Valley for 360° views of Makalu (8,485 m), Island Peak, and the towering Lhotse South Face. Descend back to Dingboche (4,410 m) for rest, hydration, and evening altitude telemetry.'
+        },
+        {
+          day: 8,
+          title: 'Dingboche to Lobuche (4,910 m) via Thukla Pass (4,830 m)',
+          route: 'Dingboche → Thukla Pass → Lobuche',
+          distance: '~8.5 km',
+          elevLabel: '4,410 m → 4,910 m',
+          sleepM: 4910,
+          peakM: 4910,
+          duration: '5–6 hrs',
+          badge: 'GLACIER MORAINE',
+          briefing: 'Traverse the broad high-altitude valley to Thukla for a warm tea break, then climb steadily up the terminal moraine to Thukla Pass (4,830 m). Pause in quiet reflection at the stone memorials honoring fallen Everest mountaineers and Sherpas before following the lateral moraine of the Khumbu Glacier into Lobuche (4,910 m).'
+        },
+        {
+          day: 9,
+          title: 'Lobuche → Gorakshep (5,140 m) → Everest Base Camp (5,364 m)',
+          route: 'Lobuche → Gorakshep → EBC → Gorakshep',
+          distance: '~12 km',
+          elevLabel: '4,910 m → 5,140 m → 5,364 m → 5,140 m',
+          sleepM: 5140,
+          peakM: 5364,
+          duration: '7–8 hrs',
+          badge: 'MILESTONE • 5,364M EBC',
+          briefing: 'The milestone day arrives. Trek across the rugged rocky moraine to Gorakshep (5,140 m), drop your main packs, and refuel with lunch. Push forward along the undulating glacier ridge to Everest Base Camp (5,364 m) right beneath the dramatic ice seracs of the Khumbu Icefall. Celebrate while our dedicated photographer captures raw high-res portraits and 4K video clips, then return to Gorakshep for the night.'
+        },
+        {
+          day: 10,
+          title: 'Pre-Dawn Kala Patthar Sunrise (5,550 m) & Descent to Pheriche',
+          route: 'Gorakshep → Kala Patthar → Pheriche',
+          distance: '~14 km',
+          elevLabel: '5,140 m → 5,550 m → 4,370 m',
+          sleepM: 4370,
+          peakM: 5550,
+          duration: '7–8 hrs',
+          badge: 'HIGH POINT • 5,550M',
+          briefing: 'Begin a pre-dawn alpine start (~4:00 AM) under headlamps to climb the iconic viewpoint of Kala Patthar (5,550 m). Watch the first golden rays of sunrise illuminate the full summit pyramid of Mt. Everest, Nuptse, and Pumori. Descend to Gorakshep for a hearty breakfast, pack up, and drop significant altitude down to Pheriche (4,370 m) for thicker oxygen and restorative sleep.'
+        },
+        {
+          day: 11,
+          title: 'Pheriche to Namche Bazaar (3,440 m)',
+          route: 'Pheriche → Namche Bazaar',
+          distance: '~19 km',
+          elevLabel: '4,370 m → 3,440 m',
+          sleepM: 3440,
+          peakM: 4370,
+          duration: '6–7 hrs',
+          badge: 'DESCENT',
+          briefing: 'Retrace your steps down the Imja Khola valley past Pangboche and Tengboche, descending into lush pine forests and climbing back along the scenic contour trail into the vibrant warmth of Namche Bazaar (3,440 m).'
+        },
+        {
+          day: 12,
+          title: 'Namche Bazaar to Lukla (2,860 m) & Crew Farewell Dinner',
+          route: 'Namche Bazaar → Lukla',
+          distance: '~19 km',
+          elevLabel: '3,440 m → 2,860 m',
+          sleepM: 2860,
+          peakM: 3440,
+          duration: '6–7 hrs',
+          badge: 'FINAL TRAIL DAY',
+          briefing: 'Your final full day on the trail. Descend Namche Hill, recross the Hillary Bridge and Dudh Koshi suspension bridges through Monjo and Phakding, and complete the final uphill pull into Lukla (2,860 m). Celebrate your achievement over a warm farewell dinner with our Nepali Sherpa guide and porter crew.'
+        },
+        {
+          day: 13,
+          title: 'Fly Lukla to Kathmandu / Ramechhap & Hotel Check-In',
+          route: 'Lukla → Kathmandu',
+          distance: '—',
+          elevLabel: '2,860 m → 1,345 m',
+          sleepM: 1345,
+          peakM: 2860,
+          duration: 'Flight + Transfer',
+          badge: 'RETURN FLIGHT',
+          briefing: 'Board your morning mountain flight from Lukla back to Kathmandu (or Ramechhap with our private road transfer back to Kathmandu). Check into your 3-star Thamel hotel, enjoy a long hot shower, rest, and explore Thamel’s cafes and souvenir shops.'
+        },
+        {
+          day: 14,
+          title: 'Departure from Kathmandu (1,345 m)',
+          route: 'Kathmandu Airport Drop',
+          distance: '—',
+          elevLabel: '1,345 m',
+          sleepM: 1345,
+          peakM: 1345,
+          duration: 'Airport Drop',
+          badge: 'DEPARTURE',
+          briefing: 'Enjoy breakfast at the hotel followed by our scheduled airport drop-off at Tribhuvan International Airport (KTM) for your onward journey home, carrying lifelong memories above 5,000 meters.'
+        }
+      ];
+
+      const GALLERY_ITEMS = [
+        {
+          src: './images/photo1.jpg',
+          frame: 'PREVIEW 01',
+          elevation: '2,800 M',
+          title: 'Suspension Bridges of Dudh Koshi',
+          caption: 'Prayer-flag crossings high above the glacial river on the push to Namche.'
+        },
+        {
+          src: './images/photo2.jpg',
+          frame: 'PREVIEW 02',
+          elevation: '3,860 M',
+          title: 'Tengboche & Ama Dablam',
+          caption: 'Monastery ridgeline framed by Ama Dablam and spring rhododendrons.'
+        },
+        {
+          src: './images/photo3.jpg',
+          frame: 'PREVIEW 03',
+          elevation: '5,364 M',
+          title: 'Everest Base Camp & Khumbu Icefall',
+          caption: 'Glacial moraine right beneath the towering blue-white seracs of the Icefall.'
+        },
+        {
+          src: './images/photo4.jpg',
+          frame: 'PREVIEW 04',
+          elevation: '5,550 M',
+          title: 'Kala Patthar Sunrise',
+          caption: 'First golden rays hitting Everest’s summit pyramid after a 4:00 AM headlamp push.'
+        }
+      ];
+
+      const READINESS_ITEMS = [
+        {
+          id: 'baggage',
+          tag: 'BAGGAGE SPEC',
+          title: 'Lukla 15 kg Strict Rule',
+          desc: '10 kg main duffel + 5 kg cabin daypack for Lukla flights (strictly 8 kg max duffel if opting for a Twin-Sharing Porter).'
+        },
+        {
+          id: 'layering',
+          tag: 'THERMAL KIT',
+          title: '-15°C to -20°C Windchill System',
+          desc: '4-layer kit: merino base layer, fleece mid-layer, -15°C rated down jacket, windproof/waterproof hardshell, thermal gloves & gaiters.'
+        },
+        {
+          id: 'fitness',
+          tag: 'TRAINING BLOCK',
+          title: '4-Week Conditioning Prep',
+          desc: 'Progressive aerobic cardio (45–60 min, 4–5x/week) paired with weighted stair climbs carrying an 8–10 kg backpack.'
+        },
+        {
+          id: 'insurance',
+          tag: 'MANDATORY',
+          title: '6,000 m Helicopter Rescue Insurance',
+          desc: 'Valid high-altitude medical & emergency helicopter evacuation insurance up to 6,000 m. Submit policy 15 days prior.'
+        }
+      ];
+
+      const FAQ_ITEMS = [
+        {
+          q: 'This is Founding Batch 01—can I talk to the Trek Leader before paying?',
+          a: 'Yes, and we strongly encourage it. Hit “15-Min Intro Call” to jump on a quick video call with our Indian Trek Leader, verify certifications, ask about minimum-batch terms, and check the vibe before transferring any token.'
+        },
+        {
+          q: 'How much extra cash (NPR) should I carry on the trail?',
+          a: 'Plan roughly NPR 1,500–2,500 per day on the trail for boiled/bottled water, hot showers, device charging, and Wi-Fi at higher teahouses, plus ~INR 3,000–4,000 recommended at the end of the trek for Sherpa guide & porter gratuities.'
+        },
+        {
+          q: 'Do Indian citizens need a Nepal visa, and what about overland border routes?',
+          a: 'Indian citizens do not need a visa for Nepal—just a valid Passport or Voter ID. If you prefer travelling overland instead of flying into Kathmandu, our team gives 1-on-1 guidance for the Gorakhpur, Raxaul, and Panitanki border crossings.'
+        },
+        {
+          q: 'Should I keep buffer days for Lukla / Ramechhap flights?',
+          a: 'Yes. Peak spring Lukla flights are weather-dependent and routinely operate via Ramechhap (Manthali Airport). Our package covers the private road transfer to Ramechhap, and we recommend booking a flexible return flight or 1–2 buffer days after Day 14.'
+        },
+        {
+          q: 'Can I rent heavy alpine gear in Thamel instead of buying everything in India?',
+          a: 'Absolutely. During your Day 01 briefing and gear check in Thamel, our Trek Leader helps you verify what you already own and points you to trusted Thamel rental shops if you want to rent a -15°C down jacket or sleeping bag.'
+        },
+        {
+          q: 'I’m joining solo—how does room sharing work on the trail?',
+          a: 'Most trekkers in our 6–10 person crew join solo. Twin-sharing rooms in Kathmandu and mountain teahouses are always paired thoughtfully by gender, and you can also opt for the Kathmandu Solo Room Upgrade (+₹2,000) for your 2 Thamel nights.'
+        }
+      ];
+
+      const BASE_PRICE = 103000;
+      const ADDON_PRICES = {
+        twinPorter: 4500,
+        soloPorter: 8500,
+        reelPack: 2000,
+        soloRoom: 2000
+      };
+
+      const state = {
+        selectedDay: 9,
+        itineraryMode: 'explorer',
+        porter: 'none',
+        reelPack: false,
+        soloRoom: false,
+        prepTab: 'inclusions',
+        openFaqIdx: 0,
+        checklist: {},
+        lightboxIdx: null
+      };
+
+      function formatINR(num) {
+        return '₹' + Number(num).toLocaleString('en-IN');
+      }
+
+      // ---- Mobile Menu ----
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+
+      menuBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.toggle('hidden');
+        menuBtn.setAttribute('aria-expanded', String(!isHidden));
+        iconOpen.classList.toggle('hidden', !isHidden);
+        iconClose.classList.toggle('hidden', isHidden);
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          menuBtn.setAttribute('aria-expanded', 'false');
+          iconOpen.classList.remove('hidden');
+          iconClose.classList.add('hidden');
+        });
+      });
+
+      // ---- Chart.js Elevation Profile ----
+      let elevationChart = null;
+      function initChart() {
+        const ctx = document.getElementById('elevationChart').getContext('2d');
+        const labels = ITINERARY.map((d) => 'D' + String(d.day).padStart(2, '0'));
+        const peakData = ITINERARY.map((d) => d.peakM);
+        const sleepData = ITINERARY.map((d) => d.sleepM);
+        const line5k = ITINERARY.map(() => 5000);
+
+        elevationChart = new Chart(ctx, {
+          type: 'line',
+          data: {
+            labels,
+            datasets: [
+              {
+                label: 'Peak Day Altitude (m)',
+                data: peakData,
+                borderColor: '#C8FF2E',
+                backgroundColor: 'rgba(200, 255, 46, 0.14)',
+                borderWidth: 2.5,
+                fill: true,
+                tension: 0.25,
+                pointRadius: ITINERARY.map((d) => (d.day === state.selectedDay ? 7 : 4)),
+                pointBackgroundColor: ITINERARY.map((d) => (d.day === state.selectedDay ? '#FFFFFF' : '#C8FF2E')),
+                pointBorderColor: '#C8FF2E',
+                pointBorderWidth: 2
+              },
+              {
+                label: 'Sleeping Altitude (m)',
+                data: sleepData,
+                borderColor: '#60A5FA',
+                backgroundColor: 'rgba(96, 165, 250, 0.08)',
+                borderWidth: 2,
+                fill: false,
+                tension: 0.25,
+                pointRadius: 3,
+                pointBackgroundColor: '#60A5FA'
+              },
+              {
+                label: '5,000 m Line',
+                data: line5k,
+                borderColor: '#FF4D29',
+                borderWidth: 1.5,
+                borderDash: [5, 5],
+                pointRadius: 0,
+                fill: false
+              }
+            ]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            interaction: { mode: 'index', intersect: false },
+            onClick: (_, elements) => {
+              if (elements && elements.length > 0) {
+                selectDay(ITINERARY[elements[0].index].day);
+              }
+            },
+            plugins: {
+              legend: { display: false },
+              tooltip: {
+                backgroundColor: '#0F1110',
+                borderColor: '#C8FF2E',
+                borderWidth: 1,
+                titleColor: '#C8FF2E',
+                bodyColor: '#F2F4F0',
+                padding: 10,
+                callbacks: {
+                  title: (items) => {
+                    const d = ITINERARY[items[0].dataIndex];
+                    return `DAY ${String(d.day).padStart(2, '0')} // ${d.route}`;
+                  },
+                  label: (item) => {
+                    if (item.dataset.label === '5,000 m Line') return null;
+                    return `${item.dataset.label}: ${Number(item.raw).toLocaleString('en-IN')} m`;
+                  }
+                }
+              }
+            },
+            scales: {
+              x: {
+                grid: { color: 'rgba(255, 255, 255, 0.05)' },
+                ticks: { color: '#9CA3AF', font: { family: 'JetBrains Mono', size: 11 } }
+              },
+              y: {
+                min: 1000,
+                max: 5800,
+                grid: { color: 'rgba(255, 255, 255, 0.06)' },
+                ticks: {
+                  color: '#9CA3AF',
+                  font: { family: 'JetBrains Mono', size: 11 },
+                  callback: (v) => v.toLocaleString('en-IN') + ' m'
+                }
+              }
+            }
+          }
+        });
+      }
+
+      // ---- Day Explorer & Table ----
+      function selectDay(dayNum) {
+        state.selectedDay = dayNum;
+        renderDayPills();
+        renderDayDetail();
+        if (elevationChart) {
+          elevationChart.data.datasets[0].pointRadius = ITINERARY.map((d) => (d.day === state.selectedDay ? 7 : 4));
+          elevationChart.data.datasets[0].pointBackgroundColor = ITINERARY.map((d) =>
+            d.day === state.selectedDay ? '#FFFFFF' : '#C8FF2E'
+          );
+          elevationChart.update('none');
+        }
+      }
+
+      function renderDayPills() {
+        const container = document.getElementById('day-pills');
+        container.innerHTML = ITINERARY.map((d) => {
+          const active = d.day === state.selectedDay;
+          const isHigh = d.peakM >= 5000;
+          return `
+            <button type="button" data-day="${d.day}"
+              class="shrink-0 rounded-xl border px-3.5 py-2 text-left transition-all ${
+                active
+                  ? 'border-volt bg-volt text-carbon font-extrabold'
+                  : 'border-white/15 bg-carboncard text-chalk/75 hover:border-volt/50 hover:text-chalk'
+              }">
+              <div class="font-mono text-[10px] uppercase tracking-wider ${active ? 'text-carbon/80' : 'text-chalk/50'}">D${String(d.day).padStart(2, '0')}</div>
+              <div class="font-mono text-xs font-bold tabular-nums ${active ? 'text-carbon' : isHigh ? 'text-volt' : 'text-chalk'}">${d.peakM.toLocaleString('en-IN')}m</div>
+            </button>
+          `;
+        }).join('');
+
+        container.querySelectorAll('button[data-day]').forEach((btn) => {
+          btn.addEventListener('click', () => selectDay(Number(btn.getAttribute('data-day'))));
+        });
+      }
+
+      function renderDayDetail() {
+        const d = ITINERARY.find((item) => item.day === state.selectedDay) || ITINERARY[0];
+        const prevDisabled = d.day === 1;
+        const nextDisabled = d.day === 14;
+        const card = document.getElementById('day-detail-card');
+
+        card.innerHTML = `
+          <div class="flex flex-wrap items-start justify-between gap-4 border-b border-white/15 pb-5">
+            <div>
+              <div class="flex flex-wrap items-center gap-2 font-mono text-[11px] font-bold">
+                <span class="rounded bg-volt px-2.5 py-1 text-carbon">DAY ${String(d.day).padStart(2, '0')} / 14</span>
+                <span class="rounded border border-white/20 bg-carbon px-2.5 py-1 text-chalk/85">${d.badge}</span>
+              </div>
+              <h3 class="mt-3 font-display text-2xl font-extrabold text-chalk sm:text-3xl">${d.title}</h3>
+            </div>
+            <div class="flex items-center gap-2">
+              <button type="button" id="day-prev-btn" ${prevDisabled ? 'disabled' : ''}
+                class="rounded-lg border border-white/20 bg-carbon px-3.5 py-2 font-mono text-xs font-bold uppercase text-chalk hover:border-volt hover:text-volt disabled:opacity-35 disabled:cursor-not-allowed">
+                ← Prev
+              </button>
+              <button type="button" id="day-next-btn" ${nextDisabled ? 'disabled' : ''}
+                class="rounded-lg border border-white/20 bg-carbon px-3.5 py-2 font-mono text-xs font-bold uppercase text-chalk hover:border-volt hover:text-volt disabled:opacity-35 disabled:cursor-not-allowed">
+                Next →
+              </button>
+            </div>
+          </div>
+
+          <div class="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
+            <div class="rounded-xl bg-carbon p-3.5 border border-white/10">
+              <div class="font-mono text-[10px] uppercase tracking-wider text-chalk/55">ELEVATION</div>
+              <div class="mt-1 font-mono text-sm font-bold text-volt tabular-nums">${d.elevLabel}</div>
+            </div>
+            <div class="rounded-xl bg-carbon p-3.5 border border-white/10">
+              <div class="font-mono text-[10px] uppercase tracking-wider text-chalk/55">DISTANCE</div>
+              <div class="mt-1 font-mono text-sm font-bold text-chalk tabular-nums">${d.distance}</div>
+            </div>
+            <div class="rounded-xl bg-carbon p-3.5 border border-white/10">
+              <div class="font-mono text-[10px] uppercase tracking-wider text-chalk/55">DURATION</div>
+              <div class="mt-1 font-mono text-sm font-bold text-chalk">${d.duration}</div>
+            </div>
+            <div class="rounded-xl bg-carbon p-3.5 border border-white/10">
+              <div class="font-mono text-[10px] uppercase tracking-wider text-chalk/55">SLEEP CAMP</div>
+              <div class="mt-1 font-mono text-sm font-bold text-[#60A5FA] tabular-nums">${d.sleepM.toLocaleString('en-IN')} m</div>
+            </div>
+          </div>
+
+          <p class="mt-5 text-sm leading-relaxed text-chalk/85 sm:text-base">${d.briefing}</p>
+        `;
+
+        const prevBtn = document.getElementById('day-prev-btn');
+        const nextBtn = document.getElementById('day-next-btn');
+        if (prevBtn && !prevDisabled) prevBtn.addEventListener('click', () => selectDay(d.day - 1));
+        if (nextBtn && !nextDisabled) nextBtn.addEventListener('click', () => selectDay(d.day + 1));
+      }
+
+      function renderItineraryTable() {
+        const tbody = document.getElementById('itinerary-table-body');
+        tbody.innerHTML = ITINERARY.map((d) => `
+          <tr class="hover:bg-carbon cursor-pointer transition-colors" data-row-day="${d.day}">
+            <td class="px-4 py-3 font-mono font-bold text-volt tabular-nums">D${String(d.day).padStart(2, '0')}</td>
+            <td class="px-4 py-3 font-semibold text-chalk">${d.route}</td>
+            <td class="px-4 py-3 font-mono text-chalk/70 tabular-nums">${d.distance}</td>
+            <td class="px-4 py-3 font-mono text-chalk/90 tabular-nums">${d.elevLabel}</td>
+            <td class="px-4 py-3 text-chalk/70">${d.duration}</td>
+          </tr>
+        `).join('');
+
+        tbody.querySelectorAll('tr[data-row-day]').forEach((row) => {
+          row.addEventListener('click', () => {
+            selectDay(Number(row.getAttribute('data-row-day')));
+            setItineraryMode('explorer');
+          });
+        });
+      }
+
+      function setItineraryMode(mode) {
+        state.itineraryMode = mode;
+        const explorerView = document.getElementById('itinerary-explorer-view');
+        const tableView = document.getElementById('itinerary-table-view');
+        const expBtn = document.getElementById('mode-explorer-btn');
+        const tblBtn = document.getElementById('mode-table-btn');
+
+        if (mode === 'explorer') {
+          explorerView.classList.remove('hidden');
+          tableView.classList.add('hidden');
+          expBtn.className = 'rounded-md bg-volt px-3.5 py-2 font-mono text-[11px] font-extrabold uppercase text-carbon transition-colors';
+          tblBtn.className = 'rounded-md px-3.5 py-2 font-mono text-[11px] font-semibold uppercase text-chalk/70 hover:text-chalk transition-colors';
+        } else {
+          explorerView.classList.add('hidden');
+          tableView.classList.remove('hidden');
+          tblBtn.className = 'rounded-md bg-volt px-3.5 py-2 font-mono text-[11px] font-extrabold uppercase text-carbon transition-colors';
+          expBtn.className = 'rounded-md px-3.5 py-2 font-mono text-[11px] font-semibold uppercase text-chalk/70 hover:text-chalk transition-colors';
+        }
+      }
+
+      document.querySelectorAll('[data-itinerary-mode]').forEach((btn) => {
+        btn.addEventListener('click', () => setItineraryMode(btn.getAttribute('data-itinerary-mode')));
+      });
+
+      // ---- Route Preview Gallery ----
+      function renderGallery() {
+        const grid = document.getElementById('gallery-grid');
+        grid.innerHTML = GALLERY_ITEMS.map((item, idx) => `
+          <button type="button" data-gallery-idx="${idx}"
+            class="group overflow-hidden rounded-2xl border-2 border-carbon bg-white text-left shadow-[4px_4px_0px_#0F1110] transition-transform hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-cobalt">
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-carbon">
+              <img src="${item.src}" alt="${item.title}" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />
+              <div class="absolute left-3 top-3 rounded bg-carbon/85 px-2.5 py-1 font-mono text-[10px] font-bold text-volt backdrop-blur-sm tabular-nums">
+                ${item.frame} // ${item.elevation}
+              </div>
+              <div class="absolute right-3 top-3 rounded bg-carbon/80 px-2 py-1 font-mono text-[10px] font-bold text-chalk/90 backdrop-blur-sm">
+                4K RAW
+              </div>
+            </div>
+            <div class="p-5">
+              <h3 class="font-display text-xl font-extrabold text-carbon group-hover:text-cobalt transition-colors">${item.title}</h3>
+              <p class="mt-1 text-xs leading-relaxed text-ash">${item.caption}</p>
+            </div>
+          </button>
+        `).join('');
+
+        grid.querySelectorAll('[data-gallery-idx]').forEach((card) => {
+          card.addEventListener('click', () => openLightbox(Number(card.getAttribute('data-gallery-idx'))));
+        });
+      }
+
+      const lightboxModal = document.getElementById('lightbox-modal');
+      function openLightbox(idx) {
+        state.lightboxIdx = idx;
+        const item = GALLERY_ITEMS[idx];
+        document.getElementById('lightbox-img').src = item.src;
+        document.getElementById('lightbox-img').alt = item.title;
+        document.getElementById('lightbox-alt').textContent = `${item.frame} // ${item.elevation}`;
+        document.getElementById('lightbox-title').textContent = item.title;
+        document.getElementById('lightbox-caption').textContent = item.caption;
+        lightboxModal.classList.remove('hidden');
+        lightboxModal.classList.add('flex');
+      }
+
+      function closeLightbox() {
+        state.lightboxIdx = null;
+        lightboxModal.classList.add('hidden');
+        lightboxModal.classList.remove('flex');
+      }
+
+      document.getElementById('lightbox-close').addEventListener('click', closeLightbox);
+      document.getElementById('lightbox-prev').addEventListener('click', () => {
+        if (state.lightboxIdx === null) return;
+        openLightbox((state.lightboxIdx - 1 + GALLERY_ITEMS.length) % GALLERY_ITEMS.length);
+      });
+      document.getElementById('lightbox-next').addEventListener('click', () => {
+        if (state.lightboxIdx === null) return;
+        openLightbox((state.lightboxIdx + 1) % GALLERY_ITEMS.length);
+      });
+      lightboxModal.addEventListener('click', (e) => {
+        if (e.target === lightboxModal) closeLightbox();
+      });
+
+      // ---- Pricing & Add-On Calculator ----
+      function getPricingSummary() {
+        let addonTotal = 0;
+        const labels = [];
+        if (state.porter === 'twin') {
+          addonTotal += ADDON_PRICES.twinPorter;
+          labels.push('Twin-Sharing Porter (+₹4,500)');
+        } else if (state.porter === 'solo') {
+          addonTotal += ADDON_PRICES.soloPorter;
+          labels.push('Solo Dedicated Porter (+₹8,500)');
+        }
+        if (state.reelPack) {
+          addonTotal += ADDON_PRICES.reelPack;
+          labels.push('Private Edited Reel Pack (+₹2,000)');
+        }
+        if (state.soloRoom) {
+          addonTotal += ADDON_PRICES.soloRoom;
+          labels.push('Kathmandu Solo Room (+₹2,000)');
+        }
+        return {
+          addonTotal,
+          total: BASE_PRICE + addonTotal,
+          tranche3: 33000 + addonTotal,
+          labels
+        };
+      }
+
+      function renderPricing() {
+        const summary = getPricingSummary();
+        document.getElementById('calc-total').textContent = formatINR(summary.total);
+        document.getElementById('calc-tranche3').textContent = formatINR(summary.tranche3);
+
+        const breakdownEl = document.getElementById('calc-breakdown');
+        let rows = `<div class="flex justify-between"><span>Base KTM–KTM Package</span><span class="font-mono font-bold text-chalk tabular-nums">₹1,03,000</span></div>`;
+        summary.labels.forEach((lbl) => {
+          const parts = lbl.split(' (');
+          const priceStr = parts[1] ? parts[1].replace(')', '') : '';
+          rows += `<div class="flex justify-between text-volt"><span>${parts[0]}</span><span class="font-mono font-bold tabular-nums">${priceStr}</span></div>`;
+        });
+        breakdownEl.innerHTML = rows;
+
+        const cardStates = {
+          twinPorter: state.porter === 'twin',
+          soloPorter: state.porter === 'solo',
+          reelPack: state.reelPack,
+          soloRoom: state.soloRoom
+        };
+
+        document.querySelectorAll('.addon-card').forEach((card) => {
+          const key = card.getAttribute('data-addon');
+          const active = cardStates[key];
+          const statusEl = card.querySelector('.addon-status');
+          if (active) {
+            card.classList.add('border-carbon', 'bg-volt', 'shadow-[3px_3px_0px_#0F1110]');
+            card.classList.remove('border-carbon/20', 'bg-white');
+            statusEl.textContent = '✓ ADDED TO LOADOUT';
+            statusEl.className = 'mt-3 font-mono text-[11px] font-extrabold uppercase text-carbon addon-status';
+          } else {
+            card.classList.remove('border-carbon', 'bg-volt', 'shadow-[3px_3px_0px_#0F1110]');
+            card.classList.add('border-carbon/20', 'bg-white');
+            statusEl.textContent = '+ Add to loadout';
+            statusEl.className = 'mt-3 font-mono text-[11px] font-bold uppercase text-ash addon-status';
+          }
+        });
+      }
+
+      document.querySelectorAll('.addon-card').forEach((card) => {
+        card.addEventListener('click', () => {
+          const key = card.getAttribute('data-addon');
+          if (key === 'twinPorter') state.porter = state.porter === 'twin' ? 'none' : 'twin';
+          if (key === 'soloPorter') state.porter = state.porter === 'solo' ? 'none' : 'solo';
+          if (key === 'reelPack') state.reelPack = !state.reelPack;
+          if (key === 'soloRoom') state.soloRoom = !state.soloRoom;
+          renderPricing();
+        });
+      });
+
+      document.getElementById('reset-addons-btn').addEventListener('click', () => {
+        state.porter = 'none';
+        state.reelPack = false;
+        state.soloRoom = false;
+        renderPricing();
+      });
+
+      // ---- Prep Tabs & Readiness Checklist ----
+      function setPrepTab(tab) {
+        state.prepTab = tab;
+        ['inclusions', 'safety', 'checklist', 'terms'].forEach((t) => {
+          document.getElementById('prep-panel-' + t).classList.toggle('hidden', t !== tab);
+        });
+        document.querySelectorAll('.prep-tab-btn').forEach((btn) => {
+          const active = btn.getAttribute('data-prep-tab') === tab;
+          btn.className = active
+            ? 'prep-tab-btn rounded-lg bg-carbon px-3.5 py-2 font-mono text-[11px] font-bold uppercase text-volt'
+            : 'prep-tab-btn rounded-lg px-3.5 py-2 font-mono text-[11px] font-bold uppercase text-ash hover:text-carbon';
+        });
+      }
+
+      document.querySelectorAll('.prep-tab-btn').forEach((btn) => {
+        btn.addEventListener('click', () => setPrepTab(btn.getAttribute('data-prep-tab')));
+      });
+
+      function renderReadiness() {
+        const list = document.getElementById('readiness-list');
+        const checkedCount = READINESS_ITEMS.filter((i) => state.checklist[i.id]).length;
+        const pct = Math.round((checkedCount / READINESS_ITEMS.length) * 100);
+        document.getElementById('readiness-bar').style.width = pct + '%';
+        document.getElementById('readiness-pct').textContent = `${checkedCount} / ${READINESS_ITEMS.length} READY`;
+
+        list.innerHTML = READINESS_ITEMS.map((item) => {
+          const checked = Boolean(state.checklist[item.id]);
+          return `
+            <button type="button" data-check-id="${item.id}"
+              class="text-left rounded-2xl border-2 p-4 transition-all ${
+                checked ? 'border-carbon bg-volt/35' : 'border-carbon/15 bg-chalk hover:border-carbon'
+              }">
+              <div class="flex items-start justify-between gap-3">
+                <div>
+                  <span class="font-mono text-[10px] font-extrabold uppercase tracking-wider ${checked ? 'text-carbon' : 'text-cobalt'}">${item.tag}</span>
+                  <h4 class="mt-1 font-display text-base font-extrabold text-carbon">${item.title}</h4>
+                </div>
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded border-2 ${
+                  checked ? 'border-carbon bg-carbon text-volt' : 'border-carbon/30 text-transparent'
+                }">✓</span>
+              </div>
+              <p class="mt-2 text-xs leading-relaxed text-ash">${item.desc}</p>
+            </button>
+          `;
+        }).join('');
+
+        list.querySelectorAll('[data-check-id]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const id = btn.getAttribute('data-check-id');
+            state.checklist[id] = !state.checklist[id];
+            renderReadiness();
+          });
+        });
+      }
+
+      // ---- FAQ Accordion ----
+      function renderFaq() {
+        const container = document.getElementById('faq-list');
+        container.innerHTML = FAQ_ITEMS.map((item, idx) => {
+          const isOpen = state.openFaqIdx === idx;
+          return `
+            <div class="rounded-2xl border-2 border-carbon bg-white overflow-hidden ${isOpen ? 'shadow-[4px_4px_0px_#0F1110]' : ''}">
+              <button type="button" data-faq-idx="${idx}" aria-expanded="${isOpen}"
+                class="flex w-full items-center justify-between gap-4 px-5 py-4 text-left font-display text-base font-extrabold text-carbon hover:bg-chalk/60 transition-colors">
+                <span>${item.q}</span>
+                <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-md border border-carbon/20 font-mono text-sm font-bold ${isOpen ? 'bg-volt text-carbon' : 'bg-chalk text-carbon'}">${isOpen ? '−' : '+'}</span>
+              </button>
+              <div class="${isOpen ? 'block' : 'hidden'} border-t border-carbon/10 px-5 py-4 text-sm leading-relaxed text-ash">
+                ${item.a}
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        container.querySelectorAll('[data-faq-idx]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const idx = Number(btn.getAttribute('data-faq-idx'));
+            state.openFaqIdx = state.openFaqIdx === idx ? null : idx;
+            renderFaq();
+          });
+        });
+      }
+
+      // ---- 15-Min Intro Call Modal ----
+      const bookingModal = document.getElementById('booking-modal');
+      const bookingForm = document.getElementById('booking-form');
+      const bookingConfirmation = document.getElementById('booking-confirmation');
+
+      function openCallModal() {
+        bookingForm.classList.remove('hidden');
+        bookingConfirmation.classList.add('hidden');
+        bookingModal.classList.remove('hidden');
+        bookingModal.classList.add('flex');
+      }
+
+      function closeBooking() {
+        bookingModal.classList.add('hidden');
+        bookingModal.classList.remove('flex');
+      }
+
+      document.querySelectorAll('[data-open-call]').forEach((btn) => {
+        btn.addEventListener('click', () => openCallModal());
+      });
+
+      document.getElementById('booking-close').addEventListener('click', closeBooking);
+      bookingModal.addEventListener('click', (e) => {
+        if (e.target === bookingModal) closeBooking();
+      });
+
+      document.getElementById('booking-edit-btn').addEventListener('click', () => {
+        bookingConfirmation.classList.add('hidden');
+        bookingForm.classList.remove('hidden');
+      });
+
+      bookingForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('bk-name').value.trim();
+        const phone = document.getElementById('bk-phone').value.trim();
+        const email = document.getElementById('bk-email').value.trim();
+        const exp = document.getElementById('bk-exp').value;
+        const notes = document.getElementById('bk-notes').value.trim();
+
+        document.getElementById('confirm-title').textContent = 'Intro Call Request Ready';
+        document.getElementById('confirm-summary-text').textContent =
+          `${name} (${phone}) — Free 15-min video call with The 5K Line Trek Leader for Founding Batch 01 (27 April 2027). Tap below to send your preferred slot directly on WhatsApp.`;
+        const waMsg = [
+          'Hi The 5K Line! I would like to book a 15-minute intro video call with the Trek Leader for Founding Batch 01 (27 April 2027).',
+          `Name: ${name}`,
+          `Phone: ${phone}`,
+          `Email: ${email}`,
+          `Experience: ${exp}`,
+          notes ? `Preferred Time / Questions: ${notes}` : ''
+        ].filter(Boolean).join('\n');
+
+        document.getElementById('confirm-wa-link').href =
+          'https://wa.me/9779717012816?text=' + encodeURIComponent(waMsg);
+
+        bookingForm.classList.add('hidden');
+        bookingConfirmation.classList.remove('hidden');
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeLightbox();
+          closeBooking();
+        }
+      });
+
+      // ---- Init ----
+      renderDayPills();
+      renderDayDetail();
+      renderItineraryTable();
+      renderGallery();
+      renderPricing();
+      renderReadiness();
+      renderFaq();
+      initChart();
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+    })();
+  </script>
+</body>
+</html>
